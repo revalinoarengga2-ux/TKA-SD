@@ -14,7 +14,7 @@ Paket 2–5 berisi soal orisinal yang disusun untuk latihan dengan tingkat kesul
 
 ## Penilaian
 
-Setiap nomor berbobot sama dan harus dijawab tepat seluruhnya. Nilai adalah persentase nomor yang benar. Untuk Paket 1, kunci dan pembahasan adalah hasil analisis, tidak disediakan sebagai kunci resmi di PDF. Redaksi beberapa soal diringkas. Nomor 20 memakai A dan D karena satuan luas dan keliling berbeda. Nomor 39 dan 40 menguji pemahaman infografik sesuai konteks bacaan.
+Setiap nomor berbobot sama dan harus dijawab tepat seluruhnya. Nilai adalah persentase nomor yang benar. Untuk Paket 1, kunci dan pembahasan adalah hasil analisis, tidak disediakan sebagai kunci resmi di PDF. Nomor 1–20 di setiap paket memakai dua paragraf cerita pada story dan pertanyaan akhir pada p. Konteks Matematika Paket 1 dikembangkan dari PDF. Nomor 20 memakai A dan D karena satuan luas dan keliling berbeda. Nomor 39 dan 40 menguji pemahaman infografik sesuai konteks bacaan.
 
 Data disimpan di localStorage masing-masing browser dan perangkat, tanpa akun atau server. Riwayat menyimpan 20 percobaan terakhir tiap paket. Web statis ini ditujukan untuk latihan mandiri karena kunci bisa dilihat di kode sumber.
 

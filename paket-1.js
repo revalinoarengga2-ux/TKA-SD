@@ -6,7 +6,7 @@ window.paket.push({
   "questions": [
     {
       "k": "B",
-      "p": "Ibu memotong piza bundar menjadi 6 bagian sama besar. Dodi menyisakan 2 potong. Gambar manakah yang menunjukkan pecahan senilai dengan bagian piza yang dimakan Dodi?",
+      "p": "Gambar manakah yang menunjukkan pecahan senilai dengan bagian piza yang dimakan Dodi?",
       "o": [
         "Gambar A",
         "Gambar B",
@@ -17,11 +17,15 @@ window.paket.push({
       "t": 0,
       "img": 1,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Sepulang latihan sepak bola, Dodi menemukan sekotak piza di meja makan. Ibu sudah memotong piza bundar itu menjadi 6 bagian sama besar. Dodi mengambil beberapa potong untuk dimakan dan menyisakan 2 potong di dalam kotak. Belum ada orang lain yang mengambil piza.",
+        "Untuk tugas pecahan, Dodi ingin mewarnai sebuah batang persegi panjang. Bagian berwarna harus menunjukkan bagian piza yang ia makan, walaupun jumlah petak pada batang berbeda dari jumlah potongan piza."
+      ]
     },
     {
       "k": "B",
-      "p": "Empat siswa menggunting pita untuk membuat kerajinan tangan. Siapa yang memiliki potongan pita paling panjang?",
+      "p": "Pita milik siapa yang sebaiknya dipilih kelompok Rina?",
       "o": [
         "Rina",
         "Sinta",
@@ -32,11 +36,15 @@ window.paket.push({
       "t": 0,
       "img": 2,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Kelompok Rina sedang menghias kado untuk acara tukar hadiah di kelas. Mereka ingin membuat satu pita besar di atas kotak. Karena sambungan akan terlihat saat pita diikat, mereka sepakat menggunakan satu potong pita terpanjang yang tersedia.",
+        "Rina membawa pita sepanjang 1/2 meter, Sinta 0,8 meter, Toni 25% dari satu meter, dan Udin 3/5 meter. Semua pita masih utuh dan siap digunakan."
+      ]
     },
     {
       "k": "B",
-      "p": "Beni membeli bola seharga Rp80.000 dengan diskon 25%. Ia membayar dengan selembar uang Rp100.000. Manakah uang kembalian yang tepat?",
+      "p": "Kombinasi lembar uang manakah yang sesuai dengan kembalian Beni?",
       "o": [
         "4 lembar Rp5.000",
         "3 lembar Rp10.000 dan 2 lembar Rp5.000",
@@ -47,11 +55,15 @@ window.paket.push({
       "t": 0,
       "img": 3,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Beni mendapat tugas membeli bola baru untuk latihan tim kelasnya. Di toko olahraga Juara, ia menemukan bola yang sesuai dengan harga pada label Rp80.000. Penjaga toko menjelaskan bahwa semua bola sepak hari itu mendapat diskon 25% dari harga pada label.",
+        "Beni hanya membeli satu bola dan menyerahkan selembar uang Rp100.000 kepada kasir. Sebelum pulang, ia ingin memeriksa apakah jumlah uang yang diterimanya sudah tepat."
+      ]
     },
     {
       "k": "C",
-      "p": "Lani menyiram tanaman setiap 3 hari dan Edo setiap 4 hari. Jika pada 2 Mei mereka menyiram bersama, kapan mereka akan menyiram bersama lagi?",
+      "p": "Tanggal berapakah yang harus ditandai Lani?",
       "o": [
         "9 Mei",
         "12 Mei",
@@ -62,11 +74,15 @@ window.paket.push({
       "t": 0,
       "img": 4,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Pada tanggal 2 Mei, Lani dan Edo datang bersama untuk menyiram tanaman di kebun sekolah. Setelah hari itu, Lani mendapat giliran setiap 3 hari sekali, sedangkan Edo setiap 4 hari sekali. Jadwal tersebut tetap berjalan pada hari Sabtu dan Minggu.",
+        "Mereka berencana membawa pupuk pada kesempatan pertama saat keduanya mendapat giliran menyiram di hari yang sama lagi. Lani ingin memberi tanda pada kalender agar tidak lupa."
+      ]
     },
     {
       "k": "B",
-      "p": "Ibu membagi 20 potong bolu dan 30 donat ke dalam kotak sebanyak mungkin. Setiap kotak mendapat jumlah yang sama untuk masing-masing jenis kue. Berapa donat dalam setiap kotak?",
+      "p": "Setelah Ibu menyiapkan kotak sebanyak mungkin, berapa donat yang harus dimasukkan ke setiap kotak?",
       "o": [
         "2 potong",
         "3 potong",
@@ -77,11 +93,15 @@ window.paket.push({
       "t": 0,
       "img": 5,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Untuk syukuran di rumah, Ibu menyiapkan 20 potong bolu dan 30 donat. Ibu ingin mengirimkan kue kepada sebanyak mungkin tetangga. Setiap tetangga akan menerima satu kotak yang berisi kedua jenis kue.",
+        "Jumlah bolu di setiap kotak harus sama. Begitu juga dengan jumlah donat di setiap kotak. Semua kue harus masuk ke dalam kotak tanpa dipotong lagi dan tanpa sisa."
+      ]
     },
     {
       "k": "D",
-      "p": "Budi membuat kerangka bambu bersisi empat. Ada dua pasang sisi berdekatan yang sama panjang, tepat sepasang sudut berhadapan sama besar, serta diagonal yang tegak lurus dan tidak sama panjang. Bangun apakah itu?",
+      "p": "Apa nama bangun datar yang dibentuk kerangka Budi?",
       "o": [
         "Jajar genjang",
         "Belah ketupat",
@@ -92,11 +112,15 @@ window.paket.push({
       "t": 0,
       "img": 6,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Budi membuat kerangka mainan dari empat bilah bambu. Dua bilah pendek sama panjang dan bertemu di satu ujung. Dua bilah lain yang lebih panjang juga sama panjang dan bertemu di ujung yang berlawanan.",
+        "Saat memeriksa kerangkanya, Budi menemukan tepat sepasang sudut berhadapan yang sama besar. Ia lalu menarik dua benang sebagai diagonal. Kedua benang berpotongan tegak lurus, tetapi panjangnya berbeda."
+      ]
     },
     {
       "k": "B",
-      "p": "Perhatikan kolam renang dengan luas 48 m² dan lebar 6 m. Pilih pernyataan yang tepat.",
+      "p": "Manakah hasil perhitungan tentang kolam renang tersebut yang tepat?",
       "o": [
         "Keliling kolam adalah 24 m.",
         "Jika setiap 1 m² membutuhkan 4 ubin, kolam membutuhkan 192 ubin.",
@@ -107,11 +131,15 @@ window.paket.push({
       "t": 0,
       "img": 7,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Pak Arif akan mengganti seluruh ubin di dasar kolam renang berbentuk persegi panjang. Pada gambar lama, ia masih bisa membaca luas dasar kolam 48 m² dan lebar 6 m, tetapi angka panjangnya sudah pudar.",
+        "Penjual ubin menjelaskan bahwa setiap 1 m² dasar kolam memerlukan 4 ubin. Pak Arif juga ingin membandingkan ukuran kolam sekarang dengan beberapa usulan perubahan ukuran sebelum membeli bahan."
+      ]
     },
     {
       "k": "C",
-      "p": "Siti menyusun tiga segitiga yang sama persis menjadi trapesium seperti pada gambar. Pernyataan manakah yang tepat?",
+      "p": "Pernyataan manakah yang tepat mengenai kebutuhan kertas untuk pola Siti?",
       "o": [
         "Siti membutuhkan kertas 32 cm².",
         "Jika Siti memiliki kertas 36 cm², masih ada sisa.",
@@ -122,11 +150,15 @@ window.paket.push({
       "t": 0,
       "img": 8,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Siti mendapat tugas membuat hiasan berbentuk trapesium untuk papan kelas. Ia mencontoh pola yang terdiri dari tiga segitiga berukuran sama persis. Setiap segitiga memiliki alas 6 cm dan tinggi 4 cm. Ketiganya disusun rapat tanpa saling menutupi.",
+        "Siti memeriksa sisa kertas warna di rumah. Ia ingin menghitung jumlah kertas yang benar-benar menjadi bagian hiasan. Abaikan kertas yang mungkin terbuang saat menggunting."
+      ]
     },
     {
       "k": "A",
-      "p": "Ibu membagi pai berbentuk setengah lingkaran menjadi tiga bagian dari titik tengahnya. Berapa besar dan jenis sudut potongan ketiga (x)?",
+      "p": "Apa yang harus ditulis Raka pada label itu?",
       "o": [
         "25° (sudut lancip)",
         "35° (sudut lancip)",
@@ -137,11 +169,15 @@ window.paket.push({
       "t": 0,
       "img": 9,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Di kelas memasak, Ibu menunjukkan cara membagi pai berbentuk setengah lingkaran. Ia membuat dua garis potong dari titik tengah sisi lurus menuju tepi lengkung. Ketiga potongan yang dihasilkan memiliki titik sudut yang sama di tengah sisi lurus tersebut.",
+        "Dua potongan pertama masing-masing membentuk sudut 65° dan 90°. Raka diminta menulis besar serta jenis sudut pada label potongan ketiga yang ditandai dengan huruf x."
+      ]
     },
     {
       "k": "D",
-      "p": "Kardus berukuran 30 cm × 20 cm × 15 cm akan diisi kubus rubik dengan rusuk 5 cm. Manakah pernyataan yang sesuai?",
+      "p": "Pernyataan manakah yang sesuai dengan susunan rubik di dalam kardus?",
       "o": [
         "Sebanyak 22 kubus memenuhi lapisan terbawah tanpa sisa.",
         "Jika lebarnya memuat 4 kubus, diperlukan 5 baris untuk memenuhi satu lapis.",
@@ -152,11 +188,15 @@ window.paket.push({
       "t": 0,
       "img": 10,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Toko mainan akan mengirim kubus rubik dengan kardus yang ukuran bagian dalamnya 30 cm × 20 cm × 15 cm. Setiap rubik berbentuk kubus dengan panjang rusuk 5 cm. Pegawai toko menata rubik berjajar rapat dengan sisi-sisinya sejajar dinding kardus.",
+        "Pegawai harus memenuhi lapisan paling bawah terlebih dahulu sebelum menyusun lapisan berikutnya. Ia ingin memperkirakan sampai lapisan mana susunan rubik jika tersedia 60 buah."
+      ]
     },
     {
       "k": "B",
-      "p": "Edo punya tali 3,5 m. Ia membuat 4 simpul sepanjang 30 cm per simpul dan memotong 3 tali masing-masing 450 mm. Jika setiap ujung jemuran perlu minimal 50 cm, bagaimana kondisi tali Edo?",
+      "p": "Kesimpulan manakah yang tepat tentang sisa tali Edo dan kecukupannya untuk kedua ikatan?",
       "o": [
         "Tersisa 135 cm, cukup untuk kedua ujung.",
         "Tersisa 95 cm, kurang 5 cm untuk kedua ujung.",
@@ -167,11 +207,15 @@ window.paket.push({
       "t": 0,
       "img": 11,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Dalam kegiatan pramuka, Edo membawa tali sepanjang 3,5 meter untuk membuat rak sepatu dari bambu. Ia membuat 4 simpul, satu di setiap sudut rak. Setiap simpul menghabiskan 30 cm tali. Ia juga memotong tiga tali penggantung yang masing-masing panjangnya 450 milimeter.",
+        "Setelah rak selesai, Edo ingin memakai sisa tali untuk mengikat kedua ujung jemuran darurat ke dua pohon. Untuk membuat ikatan di setiap ujung, ia membutuhkan sedikitnya 50 cm tali."
+      ]
     },
     {
       "k": "B",
-      "p": "Ibu membeli 2 kg 600 gram apel dan 12 ons anggur. Setiap piring harus berisi 200 gram apel dan 150 gram anggur. Jika ibu membuat piring saji sebanyak mungkin, mana kesimpulan yang tepat?",
+      "p": "Pernyataan manakah yang tepat mengenai jumlah piring lengkap dan sisa buah Ibu?",
       "o": [
         "Bisa membuat 13 piring dan menyisakan 150 gram apel.",
         "Maksimal 8 piring dan tersisa 1 kg apel.",
@@ -182,11 +226,15 @@ window.paket.push({
       "t": 0,
       "img": 12,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Menjelang acara keluarga, Ibu membeli 2 kg 600 gram apel dan 12 ons anggur. Buah itu akan dibagi ke beberapa piring agar para tamu mendapat sajian yang sama. Setiap piring harus berisi tepat 200 gram apel dan 150 gram anggur.",
+        "Ibu tidak ingin menyajikan piring yang hanya berisi satu jenis buah. Setelah membuat piring lengkap sebanyak mungkin, ia akan menyimpan buah yang tersisa di lemari pendingin."
+      ]
     },
     {
       "k": "D",
-      "p": "Galon berisi 19 liter air. Keluarga menggunakan 12.500 ml untuk minum dan 2,5 liter untuk memasak sup. Manakah pernyataan yang sesuai?",
+      "p": "Manakah pernyataan yang sesuai dengan persediaan air keluarga tersebut?",
       "o": [
         "Sisa air sekarang 3,5 dm³.",
         "Sisa air cukup untuk dua kali memasak lagi dengan kebutuhan yang sama.",
@@ -197,11 +245,15 @@ window.paket.push({
       "t": 0,
       "img": 13,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Pada Senin pagi, Ayah memasang galon penuh berisi 19 liter air di dispenser. Selama dua hari, keluarga menggunakan 12.500 ml air untuk minum. Ibu juga mengambil 2,5 liter air dari galon itu untuk memasak satu panci sup.",
+        "Pada Rabu pagi, Ibu berencana memasak sup lagi dengan kebutuhan air yang sama. Sejak galon dipasang, tidak ada air yang ditambahkan atau digunakan untuk keperluan lain."
+      ]
     },
     {
       "k": "C",
-      "p": "Perhatikan piktogram penjualan es krim di kantin sekolah. Pernyataan manakah yang sesuai dengan data?",
+      "p": "Berdasarkan piktogram, pernyataan manakah yang dapat dimasukkan Dimas ke dalam laporan?",
       "o": [
         "Total penjualan Selasa dan Rabu 36 cup.",
         "Perbandingan penjualan Selasa dan Kamis adalah 3 ∶ 2.",
@@ -212,11 +264,15 @@ window.paket.push({
       "t": 0,
       "img": 14,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Bu Rini mengelola kantin sekolah. Setiap sore ia mencatat penjualan es krim dalam bentuk gambar agar mudah dibaca oleh petugas kantin yang lain. Satu gambar es krim utuh mewakili 6 cup terjual, sedangkan setengah gambar mewakili 3 cup.",
+        "Pada Kamis sore, Bu Rini meminta bantuan Dimas untuk membandingkan penjualan dari Senin sampai Kamis. Hasilnya akan dipakai untuk menentukan persediaan es krim pekan depan."
+      ]
     },
     {
       "k": "C",
-      "p": "Diagram batang menunjukkan olahraga kegemaran siswa kelas 6 SD Tunas Bangsa. Manakah pernyataan yang benar?",
+      "p": "Pernyataan manakah yang sesuai dengan tinggi batang pada diagram?",
       "o": [
         "Perbandingan sepak bola dan basket adalah 4 ∶ 3.",
         "Basket paling sedikit diminati dengan jumlah setengah dari renang.",
@@ -227,11 +283,15 @@ window.paket.push({
       "t": 0,
       "img": 15,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Guru olahraga SD Tunas Bangsa akan mengadakan kegiatan pilihan untuk siswa kelas 6. Sebelum membagi jadwal, ia meminta setiap siswa memilih tepat satu olahraga yang paling disukai dari sepak bola, bulu tangkis, renang, dan basket.",
+        "Ketua kelas menyajikan hasil pilihan siswa dalam diagram batang. Ia harus menjelaskan perbandingan jumlah peminat beberapa cabang olahraga dan menghitung jumlah siswa yang memilih olahraga dengan bola."
+      ]
     },
     {
       "k": "SBB",
-      "p": "Andi menyusun 4 kubus sama besar di atas lantai seperti pada gambar. Tentukan kebenaran setiap pernyataan.",
+      "p": "Tentukan benar atau salah setiap pernyataan tentang rencana Andi.",
       "o": [
         "Jika alas setiap kotak tidak dicat, terdapat 9 bidang permukaan luar yang akan dicat.",
         "Jika semua kotak direkatkan lalu dilepas, ada 6 sisi yang memiliki bekas lem.",
@@ -241,11 +301,15 @@ window.paket.push({
       "t": 2,
       "img": 16,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Andi mendapat 4 kubus kayu yang ukurannya sama. Ia meletakkan tiga kubus di lantai sesuai gambar, lalu menumpuk kubus terakhir di atas salah satunya. Semua bidang yang bersentuhan antarkubus akan direkatkan dengan lem.",
+        "Andi ingin mengecat permukaan luar yang terbuka, kecuali bagian yang menyentuh lantai. Sebelum merekatkan kubus, ia juga mempertimbangkan susunan lain berbentuk balok utuh dengan panjang 3 kubus, lebar 1 kubus, dan tinggi 2 tingkat."
+      ]
     },
     {
       "k": "BBS",
-      "p": "Kelompok Rina belajar pada Sabtu, mulai pukul 09.15 dan selesai pukul 11.00. Mereka beristirahat selama 15 menit.",
+      "p": "Tentukan benar atau salah setiap catatan waktu berikut.",
       "o": [
         "Total waktu termasuk istirahat adalah 1 jam 45 menit.",
         "Waktu khusus belajar tanpa istirahat adalah 90 menit.",
@@ -255,11 +319,15 @@ window.paket.push({
       "t": 2,
       "img": 17,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Sabtu pagi, kelompok Rina berkumpul di rumahnya untuk mengerjakan tugas. Rina mencatat bahwa mereka mulai bekerja pukul 09.15 dan menyimpan semua perlengkapan tepat pukul 11.00. Di tengah kegiatan mereka berhenti selama 15 menit untuk makan kue dan minum.",
+        "Ketika mengisi jurnal, Rina harus membedakan lama seluruh pertemuan dan waktu yang digunakan khusus untuk belajar. Ia juga ingin tahu jam selesai jika pertemuan berikutnya berlangsung selama 2 jam penuh dari waktu mulai yang sama."
+      ]
     },
     {
       "k": "BBS",
-      "p": "Perhatikan tabel nilai ulangan Matematika dari 20 siswa kelas 5.",
+      "p": "Berdasarkan tabel, tentukan benar atau salah setiap pernyataan berikut.",
       "o": [
         "Jika nilai minimal untuk lulus adalah 80, seperlima siswa tidak lulus.",
         "Sebanyak 7 siswa memperoleh nilai lebih dari 80.",
@@ -269,11 +337,15 @@ window.paket.push({
       "t": 2,
       "img": 18,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Setelah memeriksa ulangan Matematika kelas 5, Bu Guru mencatat hasil 20 siswa dalam tabel. Setiap siswa memiliki satu nilai. Siswa dengan nilai minimal 80 dinyatakan lulus, sedangkan siswa yang nilainya lebih rendah akan mengikuti kegiatan perbaikan.",
+        "Ketua kelas diminta menghitung bagian siswa yang belum lulus dan jumlah siswa yang nilainya lebih dari 80. Ia harus berhati-hati karena siswa yang mendapat tepat 80 termasuk lulus."
+      ]
     },
     {
       "k": "BCD",
-      "p": "Manakah hasil pengukuran panjang benda di sekitar kita yang paling tepat dan masuk akal?",
+      "p": "Pilih semua perkiraan ukuran yang wajar untuk benda yang dimaksud.",
       "o": [
         "Tinggi meja belajar siswa 1,5 hm.",
         "Panjang pensil baru sekitar 1,7 dm.",
@@ -284,11 +356,15 @@ window.paket.push({
       "t": 1,
       "img": 19,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Saat pelajaran pengukuran, empat siswa mendapat tugas memperkirakan ukuran benda di ruang kelas. Mereka mengamati tinggi meja belajar, panjang pensil baru, tebal sekeping uang logam Rp500, dan panjang ruang kelas. Setiap siswa mencatat hasilnya dengan satuan yang berbeda.",
+        "Sebelum mengukur langsung, Bu Guru meminta seluruh kelompok membaca catatan tersebut. Ada kemungkinan angka yang ditulis terlihat kecil, tetapi satuan yang dipilih membuat ukuran benda menjadi tidak masuk akal."
+      ]
     },
     {
       "k": "AD",
-      "p": "Taman bunga berbentuk persegi panjang dengan panjang 10 m dan lebar 6 m. Pernyataan manakah yang benar?",
+      "p": "Pilih semua pernyataan yang benar tentang ukuran taman dan pemasangan tiang lampu.",
       "o": [
         "Luas taman 60 m².",
         "Keliling taman 16 m.",
@@ -299,7 +375,11 @@ window.paket.push({
       "t": 1,
       "img": 20,
       "subject": "Matematika",
-      "read": false
+      "read": false,
+      "story": [
+        "Sekolah akan menata taman bunga berbentuk persegi panjang dengan panjang 10 meter dan lebar 6 meter. Kelompok pertama menghitung luas tanah yang akan ditanami. Kelompok kedua mengukur panjang lintasan yang mengelilingi taman untuk menentukan jumlah tiang lampu.",
+        "Tiang akan dipasang setiap 4 meter sepanjang lintasan tertutup. Pengukuran dimulai dari satu tiang dan berakhir di tiang yang sama. Tidak ada tiang tambahan di sudut kecuali jika tepat berada pada titik pemasangan."
+      ]
     },
     {
       "k": "A",

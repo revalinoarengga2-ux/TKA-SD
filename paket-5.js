@@ -7,7 +7,7 @@ window.paket.push({
   "questions": [
     {
       "k": "B",
-      "p": "Sebanyak dua kursi biru dibatalkan, lalu rombongan baru memesan 8 kursi kosong. Berapa bagian seluruh kursi yang akhirnya masih kosong?",
+      "p": "Sesudah semua perubahan dicatat, berapa bagian dari seluruh kursi yang masih kosong?",
       "o": [
         "3/8",
         "1/4",
@@ -17,11 +17,15 @@ window.paket.push({
       "e": "Semula 5 + 5 + 6 + 2 = 18 kursi dipesan. Setelah perubahan ada 18 − 2 + 8 = 24 pesanan. Kursi kosong 8 dari 32 atau 1/4.",
       "t": 0,
       "block": "1",
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Panitia pertunjukan musik menyediakan empat baris kursi, masing-masing berisi delapan kursi. Pada denah pemesanan pagi hari, kursi berwarna biru sudah dipesan dan kursi berwarna putih masih tersedia. Setiap kotak mewakili satu kursi untuk satu penonton.",
+        "Menjelang siang, dua pemesan yang kursinya berwarna biru membatalkan pesanan. Kedua kursi itu kembali tersedia. Setelah itu, satu rombongan baru memesan 8 kursi kosong. Denah di bawah belum menunjukkan kedua perubahan tersebut."
+      ]
     },
     {
       "k": "A",
-      "p": "Toko menjual 1/3 persediaan jeruk pada pagi hari dan 1/4 dari sisanya pada siang hari. Jika sore hari tersisa 36 kg, berapa berat awal jeruk?",
+      "p": "Berapa kilogram berat jeruk yang diterima Bu Dewi sebelum toko dibuka?",
       "o": [
         "72 kg",
         "90 kg",
@@ -31,11 +35,15 @@ window.paket.push({
       "e": "Setelah pagi tersisa 2/3. Siang hari tersisa 3/4 dari 2/3, yaitu 1/2 persediaan awal. Dua kali 36 kg adalah 72 kg.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Toko buah milik Bu Dewi menerima satu kiriman jeruk sebelum toko dibuka. Sepanjang pagi, jeruk yang terjual mencapai 1/3 dari berat seluruh kiriman. Saat istirahat siang, Bu Dewi memindahkan semua jeruk yang belum terjual ke keranjang lain.",
+        "Pada siang hari, pembeli memborong 1/4 dari berat jeruk yang ada di keranjang baru itu. Ketika toko ditutup sore hari, Bu Dewi menimbang sisa jeruk dan memperoleh 36 kg. Tidak ada tambahan kiriman atau jeruk yang dibuang."
+      ]
     },
     {
       "k": "D",
-      "p": "Panitia memerlukan tepat 10 botol. Promo Laut berlaku berulang untuk setiap kelompok 4 botol yang dibawa pulang. Bagaimana perbandingan biayanya?",
+      "p": "Bagaimana perbandingan total biaya untuk membawa pulang tepat 10 botol dari kedua toko?",
       "o": [
         "Sama, masing-masing Rp300.000.",
         "Laut lebih murah Rp40.000.",
@@ -45,11 +53,15 @@ window.paket.push({
       "e": "Di Laut, dari 10 botol ada 2 yang gratis. Total bayar 8 × Rp40.000. Di Bukit, 10 × Rp32.000 juga Rp320.000.",
       "t": 0,
       "block": "3",
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Panitia lomba membaca akan membeli tepat 10 botol minum untuk hadiah. Dua toko menawarkan botol yang sama dengan harga awal Rp40.000 per buah. Seluruh botol harus dibeli di satu toko, dan panitia tidak perlu membayar ongkos kirim.",
+        "Di Toko Laut, untuk setiap 4 botol yang dibawa pulang, pembeli membayar 3 botol dan memperoleh 1 gratis. Promo dapat digunakan berulang kali. Botol di luar kelompok lengkap dibayar dengan harga biasa. Toko Bukit memberi diskon 20% pada setiap botol."
+      ]
     },
     {
       "k": "C",
-      "p": "Bus A berangkat setiap 15 menit mulai 06.00. Bus B berangkat setiap 20 menit mulai 06.10. Kapan pertama kali keduanya berangkat bersamaan?",
+      "p": "Pukul berapa kedua kelompok dapat berangkat bersamaan untuk pertama kalinya?",
       "o": [
         "06.45",
         "06.20",
@@ -59,11 +71,15 @@ window.paket.push({
       "e": "Jadwal A dimulai 06.00, 06.15, 06.30. Jadwal B dimulai 06.10, 06.30. Karena waktu awal berbeda, cocokkan kedua daftar.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Di terminal kecil dekat pasar, bus A dan bus B berangkat dari dua jalur yang berdampingan. Bus A mulai beroperasi pukul 06.00 dan berangkat setiap 15 menit. Bus B baru mulai beroperasi pukul 06.10 dan berangkat setiap 20 menit.",
+        "Dua kelompok peserta kunjungan akan naik bus yang berbeda. Guru ingin kedua kelompok meninggalkan terminal pada menit yang sama dan memilih kesempatan paling awal pagi itu. Semua bus berangkat tepat sesuai jadwal."
+      ]
     },
     {
       "k": "A",
-      "p": "Sebanyak 48 manik biru dan 72 manik kuning dirangkai menjadi kalung identik sebanyak mungkin tanpa sisa. Setiap kalung memakai tali 35 cm. Berapa meter tali yang diperlukan?",
+      "p": "Berapa meter tali yang diperlukan untuk membuat seluruh kalung itu?",
       "o": [
         "8,4 m",
         "9,6 m",
@@ -73,11 +89,15 @@ window.paket.push({
       "e": "FPB 48 dan 72 adalah 24 kalung. Panjang tali 24 × 35 = 840 cm atau 8,4 m.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Untuk kegiatan kerajinan, Sasa memiliki 48 manik biru dan 72 manik kuning. Ia ingin membuat kalung sebanyak mungkin dengan susunan warna yang sama. Semua manik harus habis digunakan dan setiap kalung memperoleh jumlah manik biru serta jumlah manik kuning yang sama dengan kalung lainnya.",
+        "Setelah menentukan jumlah kalung, Sasa harus menyiapkan tali. Satu kalung memerlukan 35 cm tali, termasuk bagian untuk simpul. Penjual tali meminta Sasa menyampaikan panjang total yang dibutuhkan dalam meter."
+      ]
     },
     {
       "k": "C",
-      "p": "Sirup dan air dicampur dengan perbandingan 2 : 7. Jika sudah tersedia 450 ml campuran dengan perbandingan itu, berapa ml sirup murni yang perlu ditambahkan agar perbandingannya menjadi 3 : 7?",
+      "p": "Berapa mililiter sirup murni yang harus ditambahkan Nisa ke dalam teko?",
       "o": [
         "100 ml",
         "25 ml",
@@ -87,11 +107,15 @@ window.paket.push({
       "e": "Sembilan bagian bernilai 450 ml, jadi satu bagian 50 ml. Air tetap 350 ml. Sirup harus naik dari 100 ml ke 150 ml.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Kak Nisa membuat minuman untuk bazar dengan mencampurkan sirup murni dan air dalam perbandingan volume 2 : 7. Ia sudah menyiapkan 450 ml minuman dengan perbandingan tersebut di dalam sebuah teko yang masih cukup longgar.",
+        "Setelah membandingkan beberapa contoh minuman, panitia meminta agar perbandingan sirup dan air di teko Nisa diubah menjadi 3 : 7. Nisa hanya boleh menambahkan sirup murni. Ia tidak boleh membuang campuran atau menambahkan air."
+      ]
     },
     {
       "k": "C",
-      "p": "Pagar mengikuti semua tepi luar bentuk biru, termasuk tepi yang berimpit dengan batas taman. Berapa panjang pagar?",
+      "p": "Berapa meter pagar yang diperlukan untuk mengelilingi seluruh kolam?",
       "o": [
         "20 m",
         "32 m",
@@ -101,11 +125,15 @@ window.paket.push({
       "e": "Hitung sisi terbuka per baris biru. Baris atas 4 sisi, tengah 2 sisi, bawah 6 sisi. Total 12 sisi pendek, masing-masing 2 m. Jadi 24 m.",
       "t": 0,
       "block": "7",
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Arsitek kecil di kelas Fira membuat denah taman dengan membagi lahan menjadi petak-petak persegi. Satu petak pada denah mewakili tanah dengan panjang sisi 2 meter. Petak biru akan menjadi satu kolam, sedangkan petak putih ditanami rumput.",
+        "Fira diminta menghitung panjang pagar yang mengikuti bentuk kolam. Pagar dipasang pada semua tepi luar daerah biru, termasuk bagian yang berada tepat di batas taman. Sisi yang mempertemukan dua petak biru tidak dipasangi pagar."
+      ]
     },
     {
       "k": "B",
-      "p": "Roda berdiameter 70 cm berputar 25 kali tanpa tergelincir. Gunakan π = 22/7. Berapa meter jarak yang ditempuh?",
+      "p": "Berapa meter jarak yang ditempuh sepeda selama percobaan itu?",
       "o": [
         "5,5 m",
         "55 m",
@@ -115,11 +143,15 @@ window.paket.push({
       "e": "Satu putaran sejauh keliling roda = 22/7 × 70 = 220 cm. Untuk 25 putaran jaraknya 5.500 cm atau 55 m.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Dalam percobaan mengukur jarak, Rendi memberi tanda kapur pada satu titik di tepi roda sepeda. Diameter roda tersebut 70 cm. Saat mulai, tanda kapur berada tepat pada titik roda yang menyentuh permukaan jalan.",
+        "Rendi mendorong sepeda lurus di atas jalan datar. Temannya menghitung 25 putaran penuh sampai tanda kapur kembali menyentuh jalan untuk terakhir kalinya. Roda menggelinding tanpa tergelincir. Untuk menghitung keliling roda, gunakan nilai π = 22/7."
+      ]
     },
     {
       "k": "D",
-      "p": "Pada pukul 03.30 jarum menit menunjuk angka 6 dan jarum jam berada tepat di tengah angka 3 dan 4. Berapa sudut terkecil keduanya?",
+      "p": "Berapa derajat besar sudut terkecil antara kedua jarum pada pukul 03.30?",
       "o": [
         "105°",
         "60°",
@@ -129,11 +161,15 @@ window.paket.push({
       "e": "Antarangka berjarak 30°. Dari posisi 3½ menuju 6 ada 2½ langkah, sehingga sudutnya 2½ × 30° = 75°.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Pukul 03.30, Luki mengamati jam analog di ruang keluarga. Ia melihat jarum panjang tepat menunjuk angka 6. Adiknya menggambar jarum pendek tepat di angka 3, tetapi Luki memperhatikan bahwa jarum pendek sudah bergerak melewati angka tersebut.",
+        "Mereka memeriksa kembali posisi jarum. Karena sudah lewat setengah jam dari pukul 03.00, jarum pendek berada tepat di tengah angka 3 dan 4. Semua jarak antarangka pada jam itu sama besar."
+      ]
     },
     {
       "k": "B",
-      "p": "Air dalam bak beralas 60 cm × 40 cm setinggi 25 cm. Seluruhnya dipindahkan ke bak kosong beralas 50 cm × 30 cm dan cukup tinggi. Berapa tinggi air sekarang?",
+      "p": "Setelah pemindahan selesai, berapa sentimeter tinggi air dari dasar bak kedua?",
       "o": [
         "35 cm",
         "40 cm",
@@ -143,11 +179,15 @@ window.paket.push({
       "e": "Volume tetap 60 × 40 × 25 = 60.000 cm³. Bagi dengan luas alas baru 1.500 cm² sehingga tingginya 40 cm.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Petugas laboratorium akan memindahkan air dari satu bak berbentuk balok ke bak lain yang alasnya lebih kecil. Ukuran bagian dalam alas bak pertama adalah 60 cm × 40 cm. Sebelum dipindahkan, tinggi permukaan air dari dasar bak pertama mencapai 25 cm.",
+        "Bak kedua masih kosong dan memiliki alas bagian dalam berukuran 50 cm × 30 cm. Dindingnya cukup tinggi untuk menampung seluruh air. Petugas memindahkan semua air tanpa menumpahkan atau menambahkan air sedikit pun."
+      ]
     },
     {
       "k": "B",
-      "p": "Sebuah kereta berangkat pukul 07.48. Perjalanan perlu 2 jam 37 menit termasuk satu pemberhentian 12 menit. Ada tambahan keterlambatan 18 menit. Pukul berapa kereta tiba?",
+      "p": "Pukul berapa kereta keluarga Seno tiba di stasiun tujuan?",
       "o": [
         "10.25",
         "10.43",
@@ -157,11 +197,15 @@ window.paket.push({
       "e": "Tambahkan 2 jam 37 menit ke 07.48 menjadi 10.25. Pemberhentian sudah termasuk. Tambahan 18 menit membuat waktu tiba 10.43.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Kereta yang ditumpangi keluarga Seno berangkat tepat pukul 07.48. Pada tiket tertera bahwa perjalanan dari stasiun asal sampai stasiun tujuan dijadwalkan berlangsung selama 2 jam 37 menit. Lama perjalanan itu sudah mencakup satu kali pemberhentian terjadwal selama 12 menit.",
+        "Di tengah perjalanan, petugas mengumumkan adanya tambahan waktu tunggu selama 18 menit di luar jadwal semula. Setelah itu perjalanan berjalan lancar dan kereta tidak dapat mengejar kembali waktu yang hilang. Seno perlu memberi tahu pamannya kapan harus menjemput."
+      ]
     },
     {
       "k": "A",
-      "p": "Kelas memiliki 38 siswa. Setiap siswa membutuhkan 3 lembar karton. Sudah ada 17 lembar. Karton dijual per pak isi 12 lembar. Berapa pak paling sedikit harus dibeli?",
+      "p": "Berapa pak karton paling sedikit yang perlu dibeli ketua kelas?",
       "o": [
         "9 pak",
         "10 pak",
@@ -171,11 +215,15 @@ window.paket.push({
       "e": "Kebutuhan 114 lembar, kurang 97 lembar. Delapan pak hanya 96 lembar, jadi perlu pak kesembilan.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Kelas 6 akan membuat maket lingkungan sekolah. Setiap siswa mendapat tugas membuat satu bagian maket dan memerlukan 3 lembar karton utuh. Ada 38 siswa yang ikut mengerjakan proyek. Di lemari kelas masih tersedia 17 lembar karton yang ukurannya sesuai.",
+        "Ketua kelas akan membeli kekurangannya di toko alat tulis. Toko hanya menjual karton dalam pak tertutup berisi 12 lembar dan tidak melayani pembelian satuan. Ketua kelas ingin membeli sesedikit mungkin pak tanpa membuat seorang pun kekurangan karton."
+      ]
     },
     {
       "k": "C",
-      "p": "Sepeda dipinjam pukul 08.40 dan kembali pukul 11.05. Jika dibayar dengan Rp50.000, berapa kembaliannya?",
+      "p": "Berapa rupiah uang kembalian yang seharusnya diterima Adit?",
       "o": [
         "Rp24.000",
         "Rp22.000",
@@ -185,11 +233,15 @@ window.paket.push({
       "e": "Durasi 145 menit. Setelah jam pertama tersisa 85 menit, masuk 3 blok. Biaya Rp12.000 + Rp12.000 = Rp24.000. Kembaliannya Rp26.000.",
       "t": 0,
       "block": "13",
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Ketika berlibur di taman kota, Adit menyewa satu sepeda pada pukul 08.40. Ia mengembalikan sepeda itu di tempat yang sama pada pukul 11.05. Petugas menghitung biaya dari saat sepeda dipinjam sampai dikembalikan, termasuk waktu Adit berhenti untuk beristirahat.",
+        "Jam pertama dikenai tarif tetap. Setelah itu, setiap tambahan waktu sampai 30 menit dihitung sebagai satu blok penuh, meskipun hanya sebagian blok yang terpakai. Tarif setiap blok ditunjukkan pada tabel. Adit membayar dengan selembar uang Rp50.000."
+      ]
     },
     {
       "k": "A",
-      "p": "Target pengiriman lima hari rata-rata 34 paket per hari. Pada Jumat sudah dikirim 28 paket. Berapa paket tambahan minimal agar target tercapai?",
+      "p": "Berapa paket tambahan paling sedikit yang harus dikirim pada Jumat sore?",
       "o": [
         "10",
         "12",
@@ -199,11 +251,15 @@ window.paket.push({
       "e": "Target 5 × 34 = 170 paket. Empat hari pertama 132 paket. Ditambah 28 menjadi 160, sehingga masih kurang 10.",
       "t": 0,
       "block": "14",
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Kantor pengiriman desa menetapkan target rata-rata 34 paket terkirim setiap hari selama lima hari kerja dari Senin sampai Jumat. Jumlah kiriman tidak harus sama setiap hari. Petugas menempelkan grafik hasil pengiriman empat hari pertama di ruang kerja.",
+        "Pada Jumat siang, kurir sudah berhasil mengirim 28 paket. Grafik belum memuat hasil hari Jumat tersebut. Kepala kantor ingin mengetahui berapa paket lagi yang perlu disampaikan sebelum kantor tutup agar rata-rata lima hari mencapai target."
+      ]
     },
     {
       "k": "D",
-      "p": "Berapa persen kenaikan pengiriman dari Rabu ke Kamis dibandingkan pengiriman Rabu?",
+      "p": "Berdasarkan grafik, berapa persen kenaikan jumlah paket dari Rabu ke Kamis?",
       "o": [
         "30%",
         "28%",
@@ -213,11 +269,15 @@ window.paket.push({
       "e": "Selisih 42 − 30 = 12. Gunakan jumlah awal 30 sebagai pembagi, jadi 12/30 × 100% = 40%.",
       "t": 0,
       "block": "14",
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Saat menyusun laporan mingguan, Nara melihat jumlah paket yang dikirim pada Kamis lebih banyak daripada pada Rabu. Ia diminta menjelaskan besar kenaikan itu dalam persentase agar dapat dibandingkan dengan perubahan jumlah kiriman pada pekan lain.",
+        "Teman Nara mengusulkan agar selisih jumlah paket dibagi dengan jumlah kiriman hari Kamis. Namun, formulir laporan meminta persentase kenaikan dibandingkan dengan hari sebelum kenaikan terjadi. Nara membuka kembali grafik untuk memilih angka pembanding yang tepat."
+      ]
     },
     {
       "k": "BSB",
-      "p": "Bingkai selebar 2 cm dipasang merata di luar foto 24 cm × 16 cm tanpa menutupi foto.",
+      "p": "Tentukan benar atau salah setiap pernyataan mengenai rancangan bingkai Rani.",
       "o": [
         "Ukuran luar 28 cm × 20 cm.",
         "Luas bahan bingkai yang tampak dari depan 160 cm².",
@@ -226,11 +286,15 @@ window.paket.push({
       "e": "Tambahkan 4 cm pada setiap ukuran. Luas bingkai 560 − 384 = 176 cm². Keliling luar 96 cm dan keliling foto 80 cm.",
       "t": 2,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Untuk memajang foto kelas, Rani memesan bingkai berbentuk persegi panjang. Ukuran foto adalah 24 cm × 16 cm. Bingkai dipasang di luar keempat tepi foto dengan lebar yang sama, yaitu 2 cm di setiap sisi. Seluruh bagian foto tetap terlihat.",
+        "Pembuat bingkai menggambar batas luar bingkai dan batas dalam yang tepat mengikuti tepi foto. Rani ingin memeriksa ukuran luar, luas bagian bingkai yang terlihat dari depan, serta selisih panjang keliling kedua batas pada gambar tersebut."
+      ]
     },
     {
       "k": "SBB",
-      "p": "Klub renang beranggotakan 12 siswa laki-laki dan 18 perempuan. Enam siswa laki-laki baru bergabung tanpa ada anggota yang keluar.",
+      "p": "Berdasarkan kedua daftar tersebut, tentukan benar atau salah setiap pernyataan berikut.",
       "o": [
         "Sebelum penambahan, siswa laki-laki mencapai 60%.",
         "Sesudah penambahan, perbandingan laki-laki dan perempuan 1 : 1.",
@@ -239,11 +303,15 @@ window.paket.push({
       "e": "Bagian laki-laki semula 12/30 = 40%. Setelah bertambah, masing-masing kelompok berjumlah 18. Pertambahan 6 dari 30 berarti 20%.",
       "t": 2,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Pada awal semester, klub renang sekolah memiliki 12 anggota laki-laki dan 18 anggota perempuan. Semua anggota lama tetap berlatih. Ketika pendaftaran tambahan dibuka, enam siswa laki-laki bergabung dan tidak ada tambahan anggota perempuan.",
+        "Pengurus akan membandingkan daftar anggota lama dengan daftar yang baru. Ia perlu melaporkan persentase anggota laki-laki sebelum pendaftaran, perbandingan kedua kelompok sesudah pendaftaran, dan persentase pertambahan seluruh anggota terhadap jumlah awal klub."
+      ]
     },
     {
       "k": "BSS",
-      "p": "Nilai kesimpulan berdasarkan tabel.",
+      "p": "Tentukan benar atau salah setiap kesimpulan panitia berdasarkan data permainan.",
       "o": [
         "Separuh peserta memasukkan tepat 3 atau 4 gelang.",
         "Ada 4 peserta memasukkan lebih dari 3 gelang.",
@@ -252,11 +320,15 @@ window.paket.push({
       "e": "Dari 12 peserta, 4 + 2 = 6 memasukkan 3 atau 4 gelang. Hanya 2 + 1 = 3 yang melebihi 3. Total masuk 2 + 6 + 12 + 8 + 5 = 33.",
       "t": 2,
       "block": "18",
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Dalam permainan di pesta sekolah, setiap peserta mendapat lima kesempatan untuk melempar gelang ke arah sebuah tongkat. Panitia mencatat banyak gelang yang berhasil masuk untuk setiap peserta. Peserta dengan jumlah keberhasilan yang sama dicatat pada satu baris tabel.",
+        "Setelah permainan selesai, panitia ingin mengetahui berapa peserta yang memasukkan tepat 3 atau 4 gelang, berapa yang memasukkan lebih dari 3 gelang, serta jumlah seluruh gelang yang berhasil masuk dari semua peserta. Seluruh hasil peserta sudah tercatat dalam tabel."
+      ]
     },
     {
       "k": "ACD",
-      "p": "Tiga dus identik memiliki berat kotor total 7,5 kg. Setiap dus kosong berbobot 200 g. Isi setiap dus sama berat. Pilih kesimpulan yang tepat.",
+      "p": "Pilih semua pernyataan yang tepat berdasarkan hasil penimbangan dan informasi dari pemasok.",
       "o": [
         "Berat kotor tiap dus 2,5 kg.",
         "Kemasan menyumbang 20% dari berat kotor total.",
@@ -266,11 +338,15 @@ window.paket.push({
       "e": "Tiap dus berisi 2,5 − 0,2 = 2,3 kg barang. Dua isi berbobot 4,6 kg dan tiga isi 6,9 kg. Persentase kemasan 0,6/7,5 × 100% = 8%.",
       "t": 1,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Sebuah toko menerima tiga dus identik berisi barang dengan berat bersih yang sama pada setiap dus. Petugas menimbang ketiga dus sekaligus tanpa membuka kemasannya. Timbangan menunjukkan berat kotor total 7,5 kg. Dari pemasok, petugas mengetahui bahwa satu dus kosong berbobot 200 gram.",
+        "Bagian pencatatan memerlukan berat barang tanpa kemasan, sedangkan kurir memerlukan berat beserta kemasannya. Pemilik toko juga ingin mengetahui berapa persen berat seluruh kemasan terhadap berat kotor ketiga dus. Tidak ada bahan pembungkus lain di dalam dus."
+      ]
     },
     {
       "k": "BC",
-      "p": "Panitia menyiapkan meja persegi untuk makan bersama. Tiap sisi bebas memuat satu kursi. Lima meja disusun lurus dan sisi yang saling menempel tidak diberi kursi. Pilih yang benar.",
+      "p": "Pilih semua pernyataan yang benar mengenai susunan meja dan jumlah tempat duduk.",
       "o": [
         "Dua barisan terpisah berisi 2 dan 3 meja memuat 12 tempat duduk seluruhnya.",
         "Ada 12 tempat duduk.",
@@ -280,7 +356,11 @@ window.paket.push({
       "e": "Satu baris memberi 5 kursi di setiap sisi panjang dan 2 di ujung. Tiap meja tambahan menyumbang 2 kursi. Dua baris terpisah memberi 6 + 8 = 14 kursi.",
       "t": 1,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Untuk makan bersama, panitia menyiapkan lima meja persegi berukuran sama. Saat satu meja berdiri sendiri, tiap sisinya dapat ditempati satu kursi. Panitia lalu merapatkan kelima meja dalam satu barisan lurus sehingga sisi dua meja yang berdampingan bertemu sepenuhnya.",
+        "Kursi hanya boleh diletakkan pada sisi yang bebas. Panitia ingin mengetahui jumlah tempat duduk saat ini. Mereka juga mempertimbangkan dua pilihan terpisah, yaitu menambah satu meja di ujung barisan atau memisahkan lima meja semula menjadi dua barisan berisi 2 dan 3 meja."
+      ]
     },
     {
       "k": "A",

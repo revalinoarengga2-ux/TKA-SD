@@ -7,7 +7,7 @@ window.paket.push({
   "questions": [
     {
       "k": "C",
-      "p": "Berapa bagian bibit yang sudah tumbuh dalam bentuk paling sederhana?",
+      "p": "Berapa bagian biji yang sudah tumbuh menurut catatan Dira?",
       "o": [
         "3/4",
         "4/5",
@@ -17,11 +17,15 @@ window.paket.push({
       "e": "Ada 8 kotak biru dari 12 kotak. Bagi kedua bilangan dengan 4 sehingga 8/12 menjadi 2/3.",
       "t": 0,
       "block": "1",
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Murid kelas lima menanam biji kacang hijau untuk pameran sekolah. Mereka menggunakan satu baki yang terdiri dari dua baris petak sama besar. Setiap baris memiliki enam petak dan setiap petak diisi satu biji.",
+        "Setelah beberapa hari, Dira mewarnai petak pada lembar pengamatannya. Warna biru berarti biji sudah tumbuh, sedangkan warna putih berarti belum tumbuh. Ia diminta menuliskan hasilnya sebagai pecahan paling sederhana dari seluruh biji yang ditanam."
+      ]
     },
     {
       "k": "B",
-      "p": "Manakah kemasan tepung paling berat?",
+      "p": "Kemasan tepung dengan label berat manakah yang harus dipilih Bu Ratih?",
       "o": [
         "7 ons",
         "0,8 kg",
@@ -31,11 +35,15 @@ window.paket.push({
       "e": "Dalam gram, 0,8 kg = 800, 3/4 kg = 750, dan 7 ons = 700. Nilai terbesar adalah 800.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Rombongan kelas Sari akan belajar membuat kue di rumah Bu Ratih. Empat kelompok masing-masing membawa satu kemasan tepung. Bu Ratih meminta kelompok yang membawa tepung paling banyak untuk menyiapkan adonan pertama.",
+        "Pada kemasan pertama tertulis 0,8 kg, kemasan kedua 3/4 kg, kemasan ketiga 650 gram, dan kemasan keempat 7 ons. Semua angka pada label menunjukkan berat bersih tepung tanpa pembungkus."
+      ]
     },
     {
       "k": "C",
-      "p": "Sebuah buku gambar seharga Rp24.000 mendapat diskon 25%. Berapa harga yang dibayar?",
+      "p": "Berapa rupiah yang harus diserahkan Tia kepada kasir setelah mendapat potongan harga?",
       "o": [
         "Rp20.000",
         "Rp6.000",
@@ -45,11 +53,15 @@ window.paket.push({
       "e": "Diskon seperempat harga berarti Rp6.000. Kurangi Rp24.000 dengan Rp6.000.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Tia ingin membeli buku gambar untuk mengikuti lomba melukis. Di rak alat tulis, ia melihat buku dengan ukuran yang sesuai dan harga Rp24.000. Toko sedang merayakan ulang tahun sehingga memberikan potongan 25% untuk setiap buku gambar.",
+        "Tia membawa uang pas sesuai harga sebelum diskon. Ia memutuskan membeli satu buku saja dan menyimpan sisa uang untuk membeli pensil warna pada kesempatan lain."
+      ]
     },
     {
       "k": "D",
-      "p": "Dua bel berbunyi setiap 6 dan 8 menit. Keduanya berbunyi pukul 08.00. Kapan pertama kali keduanya berbunyi bersama lagi?",
+      "p": "Pukul berapa pelatih akan menghentikan latihan untuk pertama kalinya?",
       "o": [
         "08.18",
         "08.48",
@@ -59,11 +71,15 @@ window.paket.push({
       "e": "Kelipatan 6 yang pertama juga habis dibagi 8 adalah 24. Tambahkan 24 menit pada waktu awal.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Saat latihan paduan suara, dua kelompok diminta mengikuti bunyi bel yang berbeda. Bel pertama berbunyi setiap 6 menit untuk menandai pergantian penyanyi. Bel kedua berbunyi setiap 8 menit untuk menandai pergantian pemain musik.",
+        "Pukul 08.00 kedua bel berbunyi bersama sebagai tanda latihan dimulai. Pelatih akan menghentikan latihan sebentar pada saat kedua bel pertama kali berbunyi bersama lagi."
+      ]
     },
     {
       "k": "B",
-      "p": "Ada 18 penghapus dan 24 pensil. Semuanya dibagi menjadi paket identik sebanyak mungkin. Berapa pensil dalam setiap paket?",
+      "p": "Berapa batang pensil yang perlu dimasukkan ke dalam setiap paket hadiah?",
       "o": [
         "8",
         "4",
@@ -73,11 +89,15 @@ window.paket.push({
       "e": "FPB 18 dan 24 adalah 6. Enam paket masing-masing mendapat 24 ÷ 6 = 4 pensil.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Koperasi sekolah menyumbangkan 18 penghapus dan 24 pensil untuk hadiah kegiatan membaca. Panitia ingin membungkusnya menjadi sebanyak mungkin paket agar lebih banyak siswa dapat menerima hadiah. Setiap paket akan diberikan kepada satu siswa.",
+        "Semua paket harus berisi kedua jenis alat tulis. Jumlah penghapus harus sama antarpaket dan jumlah pensil juga harus sama antarpaket. Tidak boleh ada alat tulis yang tersisa di meja panitia."
+      ]
     },
     {
       "k": "D",
-      "p": "Lencana memiliki empat sisi sama panjang dan empat sudut siku-siku. Apa nama bangun yang paling khusus untuk bentuk itu?",
+      "p": "Apa nama bangun datar yang paling khusus untuk pola lencana tersebut?",
       "o": [
         "Segitiga",
         "Trapesium dengan satu pasang sisi sejajar",
@@ -87,11 +107,15 @@ window.paket.push({
       "e": "Empat sisi yang sama panjang dan empat sudut 90° merupakan ciri persegi.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Nina membantu membuat lencana untuk anggota klub sains. Ia menerima pola karton yang memiliki empat sisi lurus. Ketika diukur dengan penggaris, keempat sisinya ternyata memiliki panjang yang sama.",
+        "Nina kemudian menempelkan sudut selembar kertas pada setiap sudut pola. Semuanya berimpit tepat dengan sudut kertas yang besarnya 90°. Ia perlu menuliskan nama bentuk pola itu pada amplop penyimpanan agar teman-temannya dapat menemukannya kembali."
+      ]
     },
     {
       "k": "A",
-      "p": "Kain spanduk panjangnya 3 m dan lebarnya 80 cm. Berapa panjang pita untuk mengelilingi seluruh tepinya sekali?",
+      "p": "Berapa sentimeter pita yang harus disiapkan Raka?",
       "o": [
         "760 cm",
         "600 cm",
@@ -101,11 +125,15 @@ window.paket.push({
       "e": "Ubah 3 m menjadi 300 cm. Keliling = 2 × (300 + 80) = 760 cm.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Panitia pentas seni membuat spanduk persegi panjang dari selembar kain. Ukuran panjang kain yang dicatat penjahit adalah 3 meter, sedangkan lebarnya tertulis 80 sentimeter. Raka ingin menghias keempat tepi spanduk dengan pita berwarna kuning.",
+        "Pita dipasang tepat satu kali mengelilingi spanduk. Kedua ujung pita akan bertemu tanpa bertumpuk dan tidak diperlukan tambahan untuk membuat simpul. Penjual meminta Raka menyebutkan kebutuhan pita dalam sentimeter."
+      ]
     },
     {
       "k": "B",
-      "p": "Bendera segitiga beralas 18 cm dengan tinggi 12 cm. Berapa luasnya?",
+      "p": "Berapa luas kertas yang menjadi satu sisi bendera Sela?",
       "o": [
         "54 cm²",
         "108 cm²",
@@ -115,11 +143,15 @@ window.paket.push({
       "e": "Luas segitiga adalah setengah hasil kali alas dan tinggi, yaitu 18 × 12 ÷ 2 = 108 cm².",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Untuk menyambut pertandingan antarkelas, Sela membuat bendera kecil dari kertas warna. Ia menggambar satu pola berbentuk segitiga dengan alas sepanjang 18 cm. Jarak tegak lurus dari puncak segitiga ke garis alas adalah 12 cm.",
+        "Pola itu akan dipakai untuk menghitung luas kertas berwarna yang tampak pada satu sisi bendera. Bagian kertas yang berada di luar garis segitiga akan dipotong dan disimpan untuk kerajinan lain."
+      ]
     },
     {
       "k": "B",
-      "p": "Jarum jam tepat menunjukkan pukul 04.00. Berapa sudut terkecil antara kedua jarum?",
+      "p": "Berapa derajat besar sudut yang akan diberi kertas warna oleh Fikri?",
       "o": [
         "150°",
         "120°",
@@ -129,11 +161,15 @@ window.paket.push({
       "e": "Satu jarak angka bernilai 360° ÷ 12 = 30°. Ada empat jarak dari 12 ke 4.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Fikri membuat jam dinding dari karton untuk dipajang di kelas. Ia membagi lingkaran menjadi 12 bagian yang sama besar dan menuliskan angka 1 sampai 12 di sepanjang tepinya. Kedua jarum dipasang pada titik pusat lingkaran.",
+        "Guru meminta Fikri menunjukkan pukul 04.00 tepat. Setelah mengatur posisi kedua jarum, Fikri harus menempelkan kertas warna pada daerah sudut yang lebih kecil di antara kedua jarum tersebut."
+      ]
     },
     {
       "k": "A",
-      "p": "Kotak mainan berukuran 20 cm × 12 cm × 8 cm. Berapa kubus rusuk 4 cm yang memenuhi kotak?",
+      "p": "Berapa banyak kubus mainan yang dapat disimpan di dalam kotak tersebut?",
       "o": [
         "30",
         "15",
@@ -143,11 +179,15 @@ window.paket.push({
       "e": "Muat 5 kubus sepanjang kotak, 3 selebar kotak, dan 2 tingkat. Total 5 × 3 × 2 = 30.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Di sudut bermain tersedia sebuah kotak penyimpanan berbentuk balok. Setelah bagian dalamnya diukur, diperoleh panjang 20 cm, lebar 12 cm, dan tinggi 8 cm. Kotak akan digunakan untuk menyimpan balok mainan berbentuk kubus dengan rusuk 4 cm.",
+        "Nia menata kubus berdampingan secara teratur. Setelah satu lapisan penuh, ia menambahkan lapisan berikutnya hingga bagian atas susunan tepat sejajar dengan bibir kotak. Tidak ada celah di antara kubus."
+      ]
     },
     {
       "k": "A",
-      "p": "Rani memiliki benang 2,4 m. Ia memakai 75 cm untuk setiap gelang. Berapa sisa benang setelah membuat 3 gelang?",
+      "p": "Berapa sentimeter benang yang masih tersedia untuk hiasan kartu setelah ketiga potongan diambil?",
       "o": [
         "15 cm",
         "165 cm",
@@ -157,11 +197,15 @@ window.paket.push({
       "e": "Benang awal 240 cm. Tiga gelang memakai 225 cm, sehingga tersisa 15 cm.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Rani ingin membuat gelang persahabatan untuk 3 temannya, masing-masing satu gelang. Ia menemukan gulungan benang sepanjang 2,4 meter di laci kerajinan. Untuk satu gelang, ia memerlukan sepotong benang sepanjang 75 sentimeter, termasuk bagian yang dipakai untuk mengikat kedua ujungnya.",
+        "Rani memotong benang untuk ketiga gelang tersebut dari gulungan yang sama. Ia berencana memakai sisa benang untuk membuat hiasan kecil pada kartu ucapan."
+      ]
     },
     {
       "k": "D",
-      "p": "Untuk satu paket sarapan diperlukan 2 roti dan 1 kotak susu. Tersedia 25 roti dan 15 kotak susu. Berapa paket lengkap paling banyak?",
+      "p": "Berapa peserta paling banyak yang bisa menerima paket sarapan lengkap?",
       "o": [
         "10",
         "13",
@@ -171,11 +215,15 @@ window.paket.push({
       "e": "Dari 25 roti dapat dibuat 12 pasang dan tersisa 1 roti. Susu mencukupi untuk 12 paket.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Sebelum berangkat berkemah, regu Melati bertugas membagikan sarapan. Dari dapur sekolah mereka menerima 25 roti dan 15 kotak susu. Semua roti berukuran sama dan tidak boleh dipotong menjadi bagian yang lebih kecil.",
+        "Setiap peserta harus menerima satu paket lengkap berisi 2 roti dan 1 kotak susu. Regu Melati akan menyimpan bahan yang tersisa jika jumlahnya tidak cukup untuk membuat satu paket lengkap lagi."
+      ]
     },
     {
       "k": "A",
-      "p": "Dispenser berisi 6 liter sari buah. Setelah 8 gelas masing-masing 250 ml diisi penuh, berapa liter sisanya?",
+      "p": "Berapa liter sari buah yang tersisa untuk tamu berikutnya?",
       "o": [
         "4 liter",
         "3 liter",
@@ -185,11 +233,15 @@ window.paket.push({
       "e": "Delapan gelas menampung 2.000 ml atau 2 liter. Sisa minuman 6 − 2 = 4 liter.",
       "t": 0,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Pada awal acara pertemuan orang tua, petugas mengisi dispenser dengan 6 liter sari buah. Di sebelah dispenser tersedia gelas-gelas berukuran sama. Setiap gelas dapat menampung 250 mililiter sari buah apabila diisi hingga garis batas.",
+        "Sebanyak 8 tamu datang bersamaan dan masing-masing menerima satu gelas yang terisi sampai garis batas. Petugas belum menambah sari buah ke dispenser dan tidak ada minuman yang tumpah saat dituangkan."
+      ]
     },
     {
       "k": "C",
-      "p": "Pada dua hari mana kenaikan jumlah pinjaman dibandingkan hari sebelumnya sama besar?",
+      "p": "Pada dua hari manakah jumlah pinjaman naik dengan selisih yang sama dibanding hari sebelumnya?",
       "o": [
         "Kamis saja",
         "Rabu dan Kamis",
@@ -199,11 +251,15 @@ window.paket.push({
       "e": "Perubahan berturut-turut adalah naik 6, turun 3, lalu naik 6. Kedua kenaikan sama besar.",
       "t": 0,
       "block": "14",
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Petugas perpustakaan mencatat jumlah buku yang dipinjam selama empat hari berturut-turut. Ketua klub baca ingin mencari hari ketika jumlah pinjaman bertambah dibandingkan dengan satu hari sebelumnya. Ia menggunakan Senin sebagai awal pencatatan.",
+        "Setelah melihat diagram, ia menduga ada dua hari dengan besar kenaikan yang sama, meskipun jumlah buku yang dipinjam pada kedua hari itu berbeda. Ia ingin menandai kedua hari tersebut untuk laporan kegiatan."
+      ]
     },
     {
       "k": "D",
-      "p": "Berapa selisih pinjaman terbanyak dan paling sedikit?",
+      "p": "Berapa selisih jumlah buku yang harus dipindai petugas pada kedua hari tersebut?",
       "o": [
         "12 buku",
         "3 buku",
@@ -213,11 +269,15 @@ window.paket.push({
       "e": "Kamis 21 buku dan Senin 12 buku. Selisihnya 21 − 12 = 9.",
       "t": 0,
       "block": "14",
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Kepala perpustakaan ingin mengetahui seberapa besar perbedaan kesibukan petugas dari Senin sampai Kamis. Untuk setiap buku yang dipinjam, petugas harus memindai satu kode buku. Buku yang dikembalikan dicatat di meja terpisah dan tidak masuk ke dalam diagram.",
+        "Ia meminta ketua klub baca membandingkan hari dengan jumlah peminjaman terbanyak dan hari dengan jumlah peminjaman paling sedikit, meskipun kedua hari tersebut tidak berurutan."
+      ]
     },
     {
       "k": "BSB",
-      "p": "Sebuah akuarium berbentuk kubus dengan rusuk bagian dalam 30 cm.",
+      "p": "Tentukan benar atau salah setiap hasil perhitungan Riko berikut.",
       "o": [
         "Luas alasnya 900 cm².",
         "Volume ruang dalamnya 9 liter.",
@@ -226,11 +286,15 @@ window.paket.push({
       "e": "Alas 30 × 30 = 900 cm². Volume 900 × 30 = 27.000 cm³ atau 27 liter. Total rusuk 12 × 30 = 360 cm.",
       "t": 2,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Sekolah akan mengisi sudut kelas dengan akuarium berbentuk kubus. Riko mengukur panjang, lebar, dan tinggi bagian dalam akuarium. Ketiganya sama, yaitu 30 cm. Ia ingin membuat gambar rancangan berdasarkan ukuran bagian dalam itu.",
+        "Pada gambar, Riko akan menandai alas yang nantinya diberi kerikil dan seluruh 12 rusuk kubus. Ia juga mencatat kapasitas air jika ruang dalam terisi penuh sebelum kerikil dan hiasan dimasukkan."
+      ]
     },
     {
       "k": "BBS",
-      "p": "Kelas tari berlangsung pukul 14.20–16.00 dengan istirahat 10 menit.",
+      "p": "Tentukan benar atau salah setiap pernyataan tentang jadwal lama dan jadwal baru tersebut.",
       "o": [
         "Selang waktu total 100 menit.",
         "Waktu menari 1 jam 30 menit.",
@@ -239,11 +303,15 @@ window.paket.push({
       "e": "Dari 14.20 ke 16.00 ada 100 menit. Waktu aktif 90 menit. Mundur 15 menit berarti selesai pukul 16.15.",
       "t": 2,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Setiap Rabu, kelompok tari menggunakan aula mulai pukul 14.20 sampai 16.00. Dalam satu pertemuan, pelatih memberi waktu istirahat selama 10 menit. Selama sisa waktu di aula, semua anggota berlatih menari.",
+        "Untuk pertemuan berikutnya, pengelola aula meminta seluruh jadwal latihan dimulai 15 menit lebih lambat. Pelatih sepakat bahwa lama latihan dan lama istirahat tidak berubah. Ketua kelompok kemudian memperbarui catatan waktunya."
+      ]
     },
     {
       "k": "SBB",
-      "p": "Periksa kesimpulan tentang data pilihan kegiatan.",
+      "p": "Berdasarkan tabel pendaftaran, tentukan benar atau salah setiap kesimpulan yang dibuat panitia.",
       "o": [
         "Jumlah peserta 26 anak.",
         "Seperempat peserta memilih menyanyi.",
@@ -252,11 +320,15 @@ window.paket.push({
       "e": "Total 8 + 6 + 10 = 24. Enam dari 24 sama dengan 1/4 dan selisih 10 dengan 8 adalah 2.",
       "t": 2,
       "block": "18",
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Sekolah membuka tiga kegiatan untuk mengisi hari terakhir sebelum liburan. Setiap anak hanya boleh memilih satu kegiatan, yaitu melukis, menyanyi, atau menari. Setelah pendaftaran ditutup, panitia memasukkan seluruh pilihan ke dalam tabel.",
+        "Ketua panitia ingin mengetahui jumlah anak yang mendaftar, bagian peserta yang memilih menyanyi, dan selisih jumlah peminat antara menari dan melukis. Data itu akan dipakai untuk membagi ruang kegiatan."
+      ]
     },
     {
       "k": "ACD",
-      "p": "Pilih semua ukuran yang setara dengan 1,5 meter.",
+      "p": "Pilih semua label ukuran yang sesuai untuk tali Dina.",
       "o": [
         "150 cm",
         "0,15 cm",
@@ -266,11 +338,15 @@ window.paket.push({
       "e": "Kalikan 1,5 dengan 100 untuk cm, 1.000 untuk mm, atau 10 untuk dm. Panjang 0,15 cm hanya 1,5 mm.",
       "t": 1,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Dina akan memesan seutas tali untuk menggantung karya seni di depan kelas. Guru mengukur tempat pemasangan dan meminta Dina menyiapkan tali sepanjang tepat 1,5 meter. Tali itu tidak boleh terlalu pendek atau perlu dipotong lagi.",
+        "Di toko terdapat beberapa kemasan dengan label panjang dalam sentimeter, milimeter, dan desimeter. Dina ingin mencatat semua pilihan kemasan yang panjang talinya sama persis dengan permintaan guru."
+      ]
     },
     {
       "k": "AB",
-      "p": "Lapangan persegi bersisi 9 m. Pilih pernyataan yang tepat.",
+      "p": "Pilih semua pernyataan yang benar tentang lapangan dan jarak yang ditempuh siswa.",
       "o": [
         "Dua putaran sepanjang tepi berjarak 72 m.",
         "Luasnya 81 m².",
@@ -280,7 +356,11 @@ window.paket.push({
       "e": "Luas awal 9² = 81 m². Keliling 36 m, sehingga dua putaran 72 m. Luas baru 100 m², bertambah 19 m².",
       "t": 1,
       "block": null,
-      "subject": "Matematika"
+      "subject": "Matematika",
+      "story": [
+        "Di halaman sekolah terdapat lapangan bermain berbentuk persegi dengan panjang sisi 9 meter. Saat pelajaran olahraga, para siswa diminta berjalan dua putaran penuh tepat di sepanjang tepi lapangan dan kembali ke titik awal.",
+        "Sekolah juga berencana memperbesar lapangan dengan menambah panjang setiap sisinya sebesar 1 meter sehingga bentuknya tetap persegi. Siswa diminta membedakan ukuran lapangan sekarang dengan ukuran setelah diperbesar."
+      ]
     },
     {
       "k": "D",
