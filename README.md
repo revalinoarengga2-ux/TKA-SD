@@ -2,13 +2,11 @@
 
 Buka index.html di browser. Pastikan semua berkas dari paket-1.js sampai paket-8.js berada di folder yang sama. Tidak memerlukan proses build. Untuk GitHub Pages, unggah isi folder ini ke root repositori. Pilih Settings → Pages → Deploy from a branch → main → / (root) dan Save.
 
-Paket 2–5 berisi soal orisinal yang disusun untuk latihan dengan tingkat kesulitan bertahap. Buka langsung paket tertentu lewat parameter ?paket=2 hingga ?paket=5. Paket 1–5 masing-masing berisi 20 soal Matematika dan 20 soal Bahasa Indonesia.
+Paket 2–5 berisi soal orisinal yang disusun untuk latihan dengan tingkat kesulitan bertahap. Buka langsung paket tertentu lewat parameter ?paket=2 hingga ?paket=8. Tambahkan &mapel=matematika untuk membuka soal hitungan pertama. Paket 1–5 masing-masing berisi 20 soal Matematika dan 20 soal Bahasa Indonesia.
 
-## Bahasa Indonesia SD
+## Paket 6–8
 
-Paket 6 adalah lembar jawab dengan kunci 30 contoh Pusmendik. Buka [naskah sumber](https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/?jenis=mata-pelajaran-wajib&mapel=bahasa-indonesia) untuk melihat teks, soal, gambar, dan pilihan lengkap. Pratinjau memerlukan izin penyematan dari situs sumber. Pertanyaan ringkas dan pembahasan ditulis untuk latihan. Urutan A–D mengikuti urutan tampilan naskah, termasuk pilihan tanpa huruf. Bila contoh sumber diperbarui, cocokkan lagi nomor dan kunci. Penilaian adalah persentase latihan, bukan nilai TKA resmi.
-
-Paket 7 dan 8 masing-masing berisi sepuluh bacaan orisinal dengan tiga butir per bacaan. Setiap paket memiliki 16 PG, 6 pilihan jamak dan 8 kategori. Kode B dan S pada kategori menandai pilihan pertama dan kedua di labels. Pembahasan dan riwayat memakai label yang sama.
+Nomor 1–30 Bahasa Indonesia dan 31–50 Matematika. Setiap bacaan memiliki tiga soal dan setiap cerita matematika memiliki dua soal. Paket 6 berisi adaptasi bacaan dan ilustrasi baru dengan urutan kunci contoh Pusmendik. Semua materi latihan tersedia langsung di halaman. Hasil 30 soal terdahulu tetap disimpan dengan penyebut 30.
 
 ## Menambah paket
 
