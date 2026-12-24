@@ -6,7 +6,7 @@ Paket 2–5 berisi soal orisinal yang disusun untuk latihan dengan tingkat kesul
 
 ## Paket 6–8
 
-Nomor 1–30 Bahasa Indonesia dan 31–50 Matematika. Setiap bacaan memiliki tiga soal dan setiap cerita matematika memiliki dua soal. Paket 6 berisi adaptasi bacaan dan ilustrasi baru dengan urutan kunci contoh Pusmendik. Semua materi latihan tersedia langsung di halaman. Hasil 30 soal terdahulu tetap disimpan dengan penyebut 30.
+Nomor 1–30 Bahasa Indonesia dan 31–60 Matematika. Paket 6 berisi adaptasi latihan dari kedua mata pelajaran. Soal 31–60 mengikuti urutan, jenis dan kunci [contoh Matematika SD Pusmendik](https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/?jenis=mata-pelajaran-wajib&mapel=matematika) dengan data dan ilustrasi yang disusun ulang. Paket 7–8 memakai variasi konteks dan pilihan. Hasil 30 dan 50 soal lama tetap memakai penyebut semula. Jawaban matematika lama tidak diterapkan pada soal pengganti.
 
 ## Menambah paket
 

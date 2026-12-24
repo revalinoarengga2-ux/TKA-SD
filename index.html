@@ -38,9 +38,9 @@
 <script src="paket-3.js?v=cerita1"></script>
 <script src="paket-4.js?v=cerita1"></script>
 <script src="paket-5.js?v=cerita1"></script>
-<script src="paket-6.js?v=dua-mapel"></script>
-<script src="paket-7.js?v=dua-mapel"></script>
-<script src="paket-8.js?v=dua-mapel"></script>
+<script src="paket-6.js?v=pusmen30"></script>
+<script src="paket-7.js?v=pusmen30"></script>
+<script src="paket-8.js?v=pusmen30"></script>
 <script>
 const $=id=>document.getElementById(id), app=$('app'),box=$('box'),letters='ABCD',packs=window.paket;
 let P,Q,s,key,storage=true;
@@ -52,14 +52,18 @@ function save(){try{localStorage.setItem(key,JSON.stringify(s))}catch{storage=fa
 function loadPack(id){const jump=!P&&new URLSearchParams(location.search).get('mapel')==='matematika';if(P && typeof history!=="undefined"){try{history.replaceState(null,"","?paket="+(Number(id)+1))}catch{}}P=packs[id]||packs[0];$('pack').value=String(packs.indexOf(P));
 $('levels').innerHTML=packs.map((x,j)=>'<button class="'+(P===x?'primary':'')+'" aria-pressed="'+(P===x)+'" onclick="loadPack('+j+')">'+x.name+'<small>'+(x.level||'Paket awal')+'</small></button>').join('');
 Q=P.questions;key='ruangtka-'+P.id;s=blank();try{s=JSON.parse(localStorage.getItem(key))||s;
-if(Q.length===50 && !s.size){
- s.h.forEach(r=>r.size=30)
+if(Q.length===60 && s.size!==60){
+ s.h.forEach(r=>r.size=r.size||s.size||30)
  if(s.end)s=blank(s.h)
- s.size=50
+ else {
+  for(const obj of [s.a,s.f]) for(const j of Object.keys(obj))if(+j>=30)delete obj[j]
+  if(s.i>=30)s.i=30
+ }
+ s.size=60
 }}catch{storage=false}
 if(jump)s.i=Math.max(0,Q.findIndex(v=>v.subject==='Matematika'));
 $('desc').textContent=(P.level?P.level+' • ':'')+Q.length+' soal • '+[...new Set(Q.map(q=>q.subject))].join(' & ');$('source').textContent=P.source;
-if(P.ref)$('source').innerHTML+=' · <a href="'+P.ref+'" target="_blank" rel="noopener noreferrer">Acuan Pusmendik ↗</a>';
+if(P.ref)$('source').innerHTML+=' · <a href="'+P.ref+'" target="_blank" rel="noopener noreferrer">Pusmendik Bahasa Indonesia ↗</a> · <a href="'+P.mathRef+'" target="_blank" rel="noopener noreferrer">Pusmendik Matematika ↗</a>';
 render()}
 const answer=i=>s.a[i]||'',complete=i=>answer(i)&&!answer(i).includes('-'),ok=i=>answer(i)===Q[i].k,count=fn=>Q.filter((_,i)=>fn(i)).length,score=(n,m)=>(100*n/m).toLocaleString('id-ID',{maximumFractionDigits:2});
 function choose(v,j){if(s.end)return;let i=s.i,a=answer(i),q=Q[i];if(q.t===2){let b=(a||'---').split('');b[j]=b[j]===v?'-':v;a=b.join('')}else if(q.t===1)a=a.includes(v)?a.replace(v,''):[...a,v].sort().join('');else a=a===v?'':v;s.a[i]=a;render()}
@@ -75,13 +79,13 @@ let options=q.o.map((v,j)=>q.t===2?'<div class="sub">'+letters[j]+'. '+v+'<br>'+
 $('subjects').innerHTML=[...new Set(Q.map(v=>v.subject))].map(sub=>'<button class="'+(sub===q.subject?'primary':'')+'" aria-pressed="'+(sub===q.subject)+'" onclick="go('+Q.findIndex(v=>v.subject===sub)+')">'+sub+' · '+count(j=>Q[j].subject===sub)+'</button>').join('')
 app.innerHTML=(end?stats():'')+'<section class="cols"><article id="question" style="scroll-margin:12px"><div class="row"><span class="tag">'+icon('M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3zM12 6v15')+q.subject+'</span>'+(end?'<b>Pembahasan</b>':'<button class="flag '+(s.f[i]?'flagged':'')+'" aria-pressed="'+!!s.f[i]+'" onclick="s.f[s.i]=!s.f[s.i];render()">'+flag+'Ragu-ragu</button>')+'</div><div class="row" style="margin-top:14px"><h2>Soal '+(i+1)+' <small>dari '+sz+'</small></h2><button class="mobile plain" onclick="$(\'map\').scrollIntoView()">Daftar soal ↓</button></div>'+
 (end?'<div class="result '+(ok(i)?'':'bad')+'"><b>'+(ok(i)?'Benar':complete(i)?'Salah':'Belum lengkap')+'</b><br>Jawabanmu · '+label(q,a)+'<br><b>Kunci · '+label(q,q.k)+'</b><div style="margin-top:9px">'+q.e+'</div></div>':'')+
-(P.ref?'<div style="margin-top:14px"><small>'+(q.subject==='Matematika'?'Soal cerita · '+(i-29)+' dari 20':q.skill+' · Bacaan '+q.block+' dari 10'+(P.name==='Paket 6'?' · Adaptasi RuangTKA':''))+'</small></div>'+media(q)+'<div class="ask">'+q.p+'</div>':q.story?'<div class="scenario"><p>'+q.story.join('</p><p>')+'</p></div>'+media(q)+'<div class="ask">'+q.p+'</div>':'<div class="prompt">'+q.p+'</div>'+media(q))+'<small>'+['Pilih satu jawaban yang benar.','Pilih semua jawaban yang benar. Jawaban lebih dari satu.','Pilih '+names(q).join(' atau ')+' untuk setiap pernyataan.'][q.t]+'</small><div class="answers '+(q.o.every(v=>v.length<16)&&!q.t?'short ':'')+(q.t===1?'multi':'')+'">'+options+'</div><footer><button '+(!i?'disabled':'')+' onclick="go(s.i-1)">'+left+'Sebelumnya</button><button class="primary" onclick="'+(i<sz-1?'go(s.i+1)':end?'window.scrollTo(0,0)':'finish()')+'">'+(i<sz-1?'Selanjutnya':end?'Lihat nilai':'Selesai')+right+'</button></footer></article>'+
+(P.ref?'<div style="margin-top:14px"><small>'+(q.subject==='Matematika'?(P.name==='Paket 6'?'Adaptasi':'Variasi')+' · <a target="_blank" rel="noopener noreferrer" href="'+P.mathRef+'">Pusmendik Matematika ↗</a> · Contoh '+(i-29)+' dari 30':q.skill+' · Bacaan '+q.block+' dari 10'+(P.name==='Paket 6'?' · Adaptasi RuangTKA':''))+'</small></div>'+media(q)+'<div class="ask">'+q.p+'</div>':q.story?'<div class="scenario"><p>'+q.story.join('</p><p>')+'</p></div>'+media(q)+'<div class="ask">'+q.p+'</div>':'<div class="prompt">'+q.p+'</div>'+media(q))+'<small>'+['Pilih satu jawaban yang benar.','Pilih semua jawaban yang benar. Jawaban lebih dari satu.','Pilih '+names(q).join(' atau ')+' untuk setiap pernyataan.'][q.t]+'</small><div class="answers '+(q.o.every(v=>v.length<16)&&!q.t?'short ':'')+(q.t===1?'multi':'')+'">'+options+'</div><footer><button '+(!i?'disabled':'')+' onclick="go(s.i-1)">'+left+'Sebelumnya</button><button class="primary" onclick="'+(i<sz-1?'go(s.i+1)':end?'window.scrollTo(0,0)':'finish()')+'">'+(i<sz-1?'Selanjutnya':end?'Lihat nilai':'Selesai')+right+'</button></footer></article>'+
 '<aside id="map"><div class="row"><h3>'+(end?'Pembahasan':'Navigasi soal')+'</h3><small>'+(end?count(ok)+' benar':n+'/'+sz+' dijawab')+'</small></div><progress max="'+sz+'" value="'+(end?count(ok):n)+'"></progress>'+grid()+(end?'<small>Hijau untuk jawaban benar. Jingga untuk jawaban salah atau belum lengkap.</small><button class="wide" onclick="window.scrollTo(0,0)">Kembali ke nilai</button>':'<div class="legend"><span style="--c:#2868ea">Dijawab</span><span style="--c:#ffbb30">Ragu-ragu</span><span style="--c:#dfe6f1">Belum</span></div><button class="wide primary" onclick="finish()">Selesai mengerjakan '+icon('M4 12l5 5L20 6')+'</button><div class="center" style="margin-top:8px"><small>'+(storage?'Tersimpan di perangkat ini':'Penyimpanan tidak tersedia')+'</small><br><button class="plain" onclick="rules()">Petunjuk pengerjaan</button></div>')+'</aside></section>';
 }
 function rules(){modal('<h2>Petunjuk pengerjaan</h2><p>Kerjakan tanpa batas waktu. Ketuk kembali jawaban untuk membatalkannya. Tandai soal yang ingin diperiksa lagi dengan bendera.</p><p>Setiap nomor bernilai sama. Untuk pilihan kompleks dan soal kategori, seluruh jawaban dalam satu nomor harus tepat. Jawaban kosong tidak mendapat poin.</p><p>Nilai = jumlah benar ÷ jumlah soal × 100. Setelah selesai kamu bisa membuka pembahasan tiap nomor.</p><button class="primary wide" onclick="box.close()">Mengerti</button>')}
 function finish(){let k=count(i=>!complete(i)),f=count(i=>s.f[i]);modal('<h2>Selesaikan latihan?</h2><p>'+count(complete)+' dari '+Q.length+' soal sudah dijawab. Ada '+k+' soal belum lengkap dan '+f+' ditandai ragu-ragu.</p><p>Setelah dikumpulkan, jawaban terkunci. Setiap nomor hanya mendapat poin jika seluruh jawabannya tepat.</p>'+(k?'<button class="wide" onclick="go('+Q.findIndex((_,i)=>!complete(i))+')">Cek soal belum lengkap</button>':'')+'<div class="row" style="margin-top:12px"><button onclick="box.close()">Kembali</button><button class="primary" onclick="submitTest()">Kumpulkan</button></div>')}
 function submitTest(){if(s.end)return;s.end=true;s.i=0;s.h.unshift({date:new Date().toLocaleString('id-ID'),a:{...s.a},b:count(ok),size:Q.length});s.h=s.h.slice(0,20);box.close();render();window.scrollTo(0,0)}
 function retry(){modal('<h2>Ulangi '+P.name+'?</h2><p>Hasil ini tetap tersedia di riwayat pada perangkat ini.</p><div class="row"><button onclick="box.close()">Batal</button><button class="primary" onclick="s=blank(s.h);box.close();render();window.scrollTo(0,0)">Mulai lagi</button></div>')}
-function historyBox(){modal('<div class="row"><h2>Riwayat '+P.name+'</h2><button onclick="box.close()">Tutup</button></div><p><small>Maksimal 20 hasil terakhir di browser ini.</small></p>'+(s.h.length?s.h.map(h=>'<details><summary>'+h.date+' · Nilai '+score(h.b,h.size||Q.length)+'</summary>'+h.b+' benar dari '+(h.size||Q.length)+' soal<br><small>Jawabanmu</small><br>'+Q.map((q,i)=>(i+1)+'. '+label(q,h.a[i]||'')).join('<br>')+'</details>').join(''):'Belum ada latihan yang selesai.'))}
+function historyBox(){modal('<div class="row"><h2>Riwayat '+P.name+'</h2><button onclick="box.close()">Tutup</button></div><p><small>Maksimal 20 hasil terakhir di browser ini.</small></p>'+(s.h.length?s.h.map(h=>'<details><summary>'+h.date+' · Nilai '+score(h.b,h.size||Q.length)+'</summary>'+h.b+' benar dari '+(h.size||Q.length)+' soal<br><small>Jawabanmu</small><br>'+Q.slice(0,h.size||Q.length).map((q,i)=>(i+1)+'. '+label(q,h.a[i]||'')).join('<br>')+'</details>').join(''):'Belum ada latihan yang selesai.'))}
 $('pack').innerHTML=packs.map((p,i)=>'<option value="'+i+'">'+p.name+'</option>').join('');loadPack(Math.max(0,packs.findIndex(x=>x.name==='Paket '+new URLSearchParams(location.search).get('paket'))))
 </script></html>

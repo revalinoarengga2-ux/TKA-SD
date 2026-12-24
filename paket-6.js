@@ -479,279 +479,412 @@ window.paket.push({
    "block": "10"
   },
   {
-   "p": "Berapa kantong yang masih tersedia setelah istirahat pertama?",
+   "p": "Berapa bagian dari satu liter isi setiap wadah?",
    "o": [
-    "5",
-    "7",
-    "9",
-    "15"
+    "5/8",
+    "4/8",
+    "5/4",
+    "3/8"
    ],
-   "k": "B",
-   "e": "Ada 8 × 24 = 192 roti. Setelah 48 roti disisihkan, tersisa 144 ÷ 6 = 24 kantong. Sisanya 24 − 17 = 7 kantong.",
+   "k": "A",
+   "e": "Setengah liter sama dengan 2/4 liter. Jumlahnya 5/4 liter. Bagilah dengan 2 sehingga diperoleh 5/8 liter.",
    "subject": "Matematika",
    "block": "m1",
    "t": 0
   },
   {
-   "p": "Pilih catatan penjualan yang benar.",
+   "p": "Berapa yang harus dibayar Fina?",
    "o": [
-    "Relawan mendapat 48 roti.",
-    "Pada awalnya ada 32 kantong siap jual.",
-    "Uang yang diterima saat istirahat pertama Rp204.000."
+    "Rp18.000",
+    "Rp24.000",
+    "Rp27.000",
+    "Rp30.000"
+   ],
+   "k": "C",
+   "e": "Harga gabungan sebelum diskon Rp12.000 + Rp18.000 = Rp30.000. Bayar 90% dari jumlah itu, yaitu Rp27.000.",
+   "subject": "Matematika",
+   "block": "m2",
+   "t": 0
+  },
+  {
+   "p": "Periksa catatan pengemasan berikut.",
+   "o": [
+    "Total cairan 23 liter.",
+    "Isi satu botol besar 400 mL.",
+    "Seluruh botol kecil memuat 6 liter."
+   ],
+   "k": "BBS",
+   "e": "Seluruh cairan 23 liter. Setara dengan 50 + 7,5 = 57,5 botol besar. Tiap botol besar berisi 0,4 liter. Botol kecil berisi 0,2 liter, totalnya 3 liter.",
+   "subject": "Matematika",
+   "block": "m3",
+   "t": 2
+  },
+  {
+   "p": "Berapa titik pada sisi yang menyentuh meja?",
+   "o": [
+    "1",
+    "3",
+    "4",
+    "6"
+   ],
+   "k": "B",
+   "e": "Total titik 1 + 2 + 3 + 4 + 5 + 6 = 21. Setiap pasangan berjumlah 21 ÷ 3 = 7. Sisi bawah memuat 7 − 4 = 3 titik.",
+   "subject": "Matematika",
+   "block": "m4",
+   "t": 0
+  },
+  {
+   "p": "Pilih semua pernyataan yang tepat.",
+   "o": [
+    "Berat isi paket 4425 gram.",
+    "Total mi melebihi 0,5 kg.",
+    "Satu bungkus gula lebih berat daripada seluruh mi."
    ],
    "k": "AC",
-   "e": "Seperempat dari 192 adalah 48. Kantong siap jual berjumlah 144 ÷ 6 = 24. Hasil penjualan 17 × Rp12.000 = Rp204.000.",
+   "e": "Beras 3000 g, gula 1000 g, dan mi 425 g. Jumlahnya 4425 g. Bandingkan 425 g dengan 500 g dan dengan 500 g.",
    "subject": "Matematika",
-   "block": "m1",
+   "block": "m5",
    "t": 1
   },
   {
-   "p": "Berapa meter panjang pagar yang dibutuhkan?",
+   "p": "Tentukan kebenaran setiap kesimpulan.",
    "o": [
-    "54",
-    "57",
-    "58,5",
-    "60"
-   ],
-   "k": "B",
-   "e": "Keliling kebun 2 × (18 + 12) = 60 m. Kedua pintu memerlukan 3 m sehingga pagar sepanjang 57 m.",
-   "subject": "Matematika",
-   "block": "m2",
-   "t": 0
-  },
-  {
-   "p": "Periksa pernyataan tim kebun.",
-   "o": [
-    "Luas kebun 216 m².",
-    "Luas tempat membaca 20 m².",
-    "Rumput menutupi 192 m²."
+    "Pada Rabu ada 10 pengunjung lebih banyak daripada Senin.",
+    "Jumlah kunjungan selama lima hari 100.",
+    "Selisih jumlah pengunjung antara dua hari berurutan paling banyak 5."
    ],
    "k": "BSB",
-   "e": "Luas total 18 × 12 = 216 m². Tempat membaca 6 × 4 = 24 m². Sisanya 216 − 24 = 192 m².",
-   "subject": "Matematika",
-   "block": "m2",
-   "t": 2
-  },
-  {
-   "p": "Kapan kegiatan mendongeng diadakan?",
-   "o": [
-    "11 Juni",
-    "17 Juni",
-    "24 Juni",
-    "27 Juni"
-   ],
-   "k": "D",
-   "e": "Kelipatan bersama terkecil 6 dan 8 adalah 24. Hitung 24 hari sesudah tanggal 3, yaitu 27 Juni.",
-   "subject": "Matematika",
-   "block": "m3",
-   "t": 0
-  },
-  {
-   "p": "Berapa kali mobil perpustakaan datang selama Juni?",
-   "o": [
-    "3",
-    "4",
-    "5",
-    "6"
-   ],
-   "k": "C",
-   "e": "Mulai tanggal 3, tambahkan 6 berulang kali. Tanggal kunjungannya 3, 9, 15, 21, dan 27 Juni.",
-   "subject": "Matematika",
-   "block": "m3",
-   "t": 0
-  },
-  {
-   "p": "Berapa mililiter air yang diisikan ke setiap botol?",
-   "o": [
-    "650 mL",
-    "700 mL",
-    "750 mL",
-    "850 mL"
-   ],
-   "k": "C",
-   "e": "Air yang dibagi 2 × 12,5 − 4 = 21 liter atau 21.000 mL. Setiap botol berisi 21.000 ÷ 28 = 750 mL.",
-   "subject": "Matematika",
-   "block": "m4",
-   "t": 0
-  },
-  {
-   "p": "Berapa liter air yang masih tersedia sore itu?",
-   "o": [
-    "16,5",
-    "17,5",
-    "18",
-    "19"
-   ],
-   "k": "A",
-   "e": "Masih ada 28 − 6 = 22 botol penuh. Isinya 22 × 750 = 16.500 mL atau 16,5 liter.",
-   "subject": "Matematika",
-   "block": "m4",
-   "t": 0
-  },
-  {
-   "p": "Berapa lama Lala berlatih hari Jumat?",
-   "o": [
-    "35 menit",
-    "40 menit",
-    "45 menit",
-    "50 menit"
-   ],
-   "k": "D",
-   "e": "Jumlah waktu 5 × 40 = 200 menit. Empat hari pertama berjumlah 150 menit. Jumat 200 − 150 = 50 menit.",
-   "subject": "Matematika",
-   "block": "m5",
-   "t": 0
-  },
-  {
-   "p": "Tentukan kebenaran kesimpulan Lala.",
-   "o": [
-    "Ada tiga hari dengan latihan lebih dari 40 menit.",
-    "Selisih waktu terlama dan tersingkat 20 menit.",
-    "Jumlah waktu latihan 3 jam 20 menit."
-   ],
-   "k": "SBB",
-   "e": "Hanya Selasa dan Jumat yang lebih dari 40 menit. Selisihnya 50 − 30 = 20 menit. Total 200 menit sama dengan 3 jam 20 menit.",
-   "subject": "Matematika",
-   "block": "m5",
-   "t": 2
-  },
-  {
-   "p": "Berapa kembalian sebelum Dina membeli kertas?",
-   "o": [
-    "Rp16.000",
-    "Rp21.000",
-    "Rp25.000",
-    "Rp31.000"
-   ],
-   "k": "C",
-   "e": "Potongan 15% × Rp60.000 = Rp9.000. Belanja Rp51.000 + Rp24.000 = Rp75.000. Kembalian Rp25.000.",
+   "e": "Rabu dikurangi Senin = 20 − 10 = 10. Totalnya 10 + 15 + 20 + 25 + 25 = 95. Selisih berurutan 5, 5, 5, dan 0.",
    "subject": "Matematika",
    "block": "m6",
+   "t": 2
+  },
+  {
+   "p": "Periksa tiga pernyataan berikut.",
+   "o": [
+    "Hasil Rina adalah 10.",
+    "Hasil Dika lebih sedikit daripada hasil Rina.",
+    "Hasil Siti adalah 3."
+   ],
+   "k": "BBS",
+   "e": "Kalikan banyak lambang dengan 2. Hasil Rina, Dika, dan Siti berturut-turut 10, 8, dan 6.",
+   "subject": "Matematika",
+   "block": "m7",
+   "t": 2
+  },
+  {
+   "p": "Berapa hektare lahan yang masih memerlukan saluran air?",
+   "o": [
+    "0,7",
+    "1,4",
+    "2,1",
+    "2,8"
+   ],
+   "k": "D",
+   "e": "Bagian yang belum mendapat saluran 1 − 1/5 = 4/5. Luasnya 4/5 × 3,5 = 2,8 hektare.",
+   "subject": "Matematika",
+   "block": "m8",
    "t": 0
   },
   {
-   "p": "Berapa lembar kertas yang dapat dibeli Dina?",
+   "p": "Berapa volume baru dalam meter kubik?",
    "o": [
+    "4,5",
+    "9",
+    "18",
+    "22,5"
+   ],
+   "k": "B",
+   "e": "Perubahan volume mengikuti hasil kali perubahan ukuran. Volume baru = 2 × ½ × 1 × 9 = 9 m³.",
+   "subject": "Matematika",
+   "block": "m9",
+   "t": 0
+  },
+  {
+   "p": "Pukul berapa mereka sampai?",
+   "o": [
+    "07.45",
+    "08.00",
+    "08.30",
+    "09.00"
+   ],
+   "k": "B",
+   "e": "Waktu berkendara 140 ÷ 80 × 60 = 105 menit. Tambah 15 menit istirahat menjadi 120 menit sejak 06.00, yaitu 08.00.",
+   "subject": "Matematika",
+   "block": "m10",
+   "t": 0
+  },
+  {
+   "p": "Periksa waktu tunggu pada kartu.",
+   "o": [
+    "45 hari.",
+    "6 minggu dan 3 hari.",
+    "Tepat dua bulan."
+   ],
+   "k": "BBS",
+   "e": "Hitung seluruh Mei dan 14 hari pada Juni. Total 31 + 14 = 45 hari atau 6 minggu 3 hari. Tanggal acara belum mencapai dua bulan penuh.",
+   "subject": "Matematika",
+   "block": "m11",
+   "t": 2
+  },
+  {
+   "p": "Berapa kilogram berat satu buah mangga?",
+   "o": [
+    "0,2",
+    "0,25",
+    "0,3",
+    "0,35"
+   ],
+   "k": "B",
+   "e": "Berat semua mangga = 3 − 1,25 = 1,75 kg. Berat satu buah 1,75 ÷ 7 = 0,25 kg.",
+   "subject": "Matematika",
+   "block": "m12",
+   "t": 0
+  },
+  {
+   "p": "Periksa perkiraan petugas.",
+   "o": [
+    "Isi awal 80 liter.",
+    "Bak dapat diisi penuh 5 kali.",
+    "Jika setiap lokasi memakai 10 liter, air cukup untuk 8 lokasi."
+   ],
+   "k": "BSB",
+   "e": "1 hL = 100 liter sehingga tersedia 80 liter. Banyak pengisian 80 ÷ 20 = 4. Untuk 10 liter per lokasi, air cukup bagi 8 lokasi.",
+   "subject": "Matematika",
+   "block": "m13",
+   "t": 2
+  },
+  {
+   "p": "Kotak mana saja yang dapat dipakai?",
+   "o": [
+    "8 cm × 2 cm × 4 cm",
+    "4 cm × 4 cm × 4 cm",
+    "4 cm × 3 cm × 5 cm"
+   ],
+   "k": "AB",
+   "e": "Kalikan ketiga ukuran. Bentuk 8 × 2 × 4 dan 4 × 4 × 4 sama-sama memuat 64 kubus. Bentuk 4 × 3 × 5 hanya memuat 60 kubus.",
+   "subject": "Matematika",
+   "block": "m14",
+   "t": 1
+  },
+  {
+   "p": "Periksa catatan pengunjung.",
+   "o": [
+    "Jarak gerbang ke Zebra adalah 6000 mm.",
+    "Jarak Kapibara ke Kanguru adalah 1.500 cm.",
+    "Dari Jerapah ke Kanguru perlu berjalan 25 m ke barat."
+   ],
+   "k": "SBB",
+   "e": "60 m = 60000 mm. Selisih Kanguru dan Kapibara adalah 15 m atau 1.500 cm. Posisi Jerapah berada 25 m lebih jauh ke timur daripada Kanguru.",
+   "subject": "Matematika",
+   "block": "m15",
+   "t": 2
+  },
+  {
+   "p": "Berapa sentimeter sisa bahan?",
+   "o": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "k": "B",
+   "e": "Diperoleh 21 potong sepanjang 315 cm seluruhnya. Sisa 320 − 315 = 5 cm, kurang dari panjang satu potong.",
+   "subject": "Matematika",
+   "block": "m16",
+   "t": 0
+  },
+  {
+   "p": "Berapa minggu lagi mereka pertama kali bertemu kembali?",
+   "o": [
+    "4",
+    "9",
+    "12",
+    "24"
+   ],
+   "k": "C",
+   "e": "Cari KPK dari 2, 3, dan 4. Kelipatan 4 mulai dari 4, 8, 12. Yang pertama habis dibagi ketiganya adalah 12.",
+   "subject": "Matematika",
+   "block": "m17",
+   "t": 0
+  },
+  {
+   "p": "Berapa meter bahan yang dipakai?",
+   "o": [
+    "1",
+    "3/4",
+    "5/4",
+    "6/4"
+   ],
+   "k": "A",
+   "e": "Setengah dari ½ meter adalah ¼ meter. Jadi panjangnya 3/4 + 1/4 = 4/4 meter atau 1 meter.",
+   "subject": "Matematika",
+   "block": "m18",
+   "t": 0
+  },
+  {
+   "p": "Pecahan mana yang tepat?",
+   "o": [
+    "7/12",
+    "5/12",
+    "5/6",
+    "4/12"
+   ],
+   "k": "B",
+   "e": "Ada 2 × 6 = 12 petak. Sebanyak 5 petak cokelat tua. Bagian itu adalah 5/12.",
+   "subject": "Matematika",
+   "block": "m19",
+   "t": 0
+  },
+  {
+   "p": "Berapa meter panjang seluruh tepi?",
+   "o": [
+    "58",
+    "68",
+    "72",
+    "96"
+   ],
+   "k": "B",
+   "e": "Sisi bawah 20 − 8 = 12 m. Sisi tegak di lekukan 14 − 8 = 6 m. Jumlah sisi mendatar 40 m dan sisi tegak 28 m, total 68 m.",
+   "subject": "Matematika",
+   "block": "m20",
+   "t": 0
+  },
+  {
+   "p": "Berapa dus yang harus dipesan agar semua peserta mendapat jatah tepat tanpa sisa?",
+   "o": [
+    "8",
     "10",
-    "11",
+    "12",
+    "24"
+   ],
+   "k": "C",
+   "e": "Jumlah peserta 96. Kebutuhan 96 × 3 = 288 buah. Pesan 288 ÷ 24 = 12 dus.",
+   "subject": "Matematika",
+   "block": "m21",
+   "t": 0
+  },
+  {
+   "p": "Siapa yang sudah menempuh tepat 3/5 dari target?",
+   "o": [
+    "Andi",
+    "Beni",
+    "Citra",
+    "Dika"
+   ],
+   "k": "B",
+   "e": "3/5 = 60%. Laporan lain bernilai 40%, 50%, dan 55%. Hanya Beni yang menempuh 6 km.",
+   "subject": "Matematika",
+   "block": "m22",
+   "t": 0
+  },
+  {
+   "p": "Apa nama bangun yang dimaksud?",
+   "o": [
+    "Persegi",
+    "Persegi panjang",
+    "Belah ketupat",
+    "Layang-layang dengan dua sisi berbeda panjang"
+   ],
+   "k": "C",
+   "e": "Belah ketupat memiliki empat sisi sama panjang dan diagonal saling tegak lurus. Sudut 60° menyingkirkan persegi dan persegi panjang. Pilihan layang-layang dengan sisi berbeda panjang juga tidak cocok.",
+   "subject": "Matematika",
+   "block": "m23",
+   "t": 0
+  },
+  {
+   "p": "Pukul berapa ia berangkat pulang?",
+   "o": [
+    "09.45",
+    "10.00",
+    "10.05",
+    "10.25"
+   ],
+   "k": "C",
+   "e": "Sampai pukul 08.10. Setelah 95 menit, latihan berakhir pukul 09.45. Tambahkan 20 menit untuk mendapat 10.05.",
+   "subject": "Matematika",
+   "block": "m24",
+   "t": 0
+  },
+  {
+   "p": "Berapa mobil lagi yang bisa ditampung?",
+   "o": [
+    "9",
+    "10",
     "12",
     "14"
    ],
-   "k": "A",
-   "e": "Bagilah sisa uang dengan harga satu lembar. Rp25.000 ÷ Rp2.500 = 10 lembar.",
-   "subject": "Matematika",
-   "block": "m6",
-   "t": 0
-  },
-  {
-   "p": "Berapa jarak dari sekolah ke danau melalui pos pertama?",
-   "o": [
-    "2 km",
-    "3 km",
-    "5 km",
-    "10 km"
-   ],
-   "k": "C",
-   "e": "Panjang pada peta 8 + 12 = 20 cm. Jarak asli 20 × 25.000 = 500.000 cm = 5 km.",
-   "subject": "Matematika",
-   "block": "m7",
-   "t": 0
-  },
-  {
-   "p": "Pilih pernyataan yang benar tentang perjalanan tersebut.",
-   "o": [
-    "Ruas kedua sepanjang 3 km.",
-    "Jarak pulang pergi 10 km.",
-    "Seluruh perjalanan termasuk istirahat memerlukan 60 menit."
-   ],
-   "k": "AB",
-   "e": "Ruas kedua 12 × 25.000 cm = 3 km. Total 2 × 5 = 10 km. Waktu bergerak 1 jam, ditambah istirahat menjadi 75 menit.",
-   "subject": "Matematika",
-   "block": "m7",
-   "t": 1
-  },
-  {
-   "p": "Berapa kubus dalam satu lapisan di dasar kotak?",
-   "o": [
-    "10",
-    "18",
-    "20",
-    "24"
-   ],
-   "k": "D",
-   "e": "Sepanjang dasar muat 60 ÷ 10 = 6 kubus, dan selebar dasar 40 ÷ 10 = 4 kubus. Jadi ada 6 × 4 = 24 kubus.",
-   "subject": "Matematika",
-   "block": "m8",
-   "t": 0
-  },
-  {
-   "p": "Berapa kubus tambahan agar kotak terisi penuh?",
-   "o": [
-    "24",
-    "36",
-    "48",
-    "72"
-   ],
-   "k": "A",
-   "e": "Tinggi kotak memuat 30 ÷ 10 = 3 lapisan. Dua lapisan sudah ada, jadi perlu satu lapisan lagi berisi 24 kubus.",
-   "subject": "Matematika",
-   "block": "m8",
-   "t": 0
-  },
-  {
-   "p": "Berapa potong pita yang dihasilkan kedua gulungan?",
-   "o": [
-    "14",
-    "16",
-    "18",
-    "20"
-   ],
    "k": "B",
-   "e": "Dari 750 cm diperoleh 10 potong dan dari 450 cm diperoleh 6 potong. Total 16 potong.",
+   "e": "Kapasitas mobil 36 ÷ 2 = 18. Tersisa 9 − 1 = 8 mobil. Tempat kosong 18 − 8 = 10.",
    "subject": "Matematika",
-   "block": "m9",
+   "block": "m25",
    "t": 0
   },
   {
-   "p": "Periksa catatan panitia.",
+   "p": "Periksa laporan zona motor.",
    "o": [
-    "Setelah 13 medali selesai, tersisa 3 potong.",
-    "Pita yang tersedia cukup untuk semua pesanan tambahan.",
-    "Panitia masih perlu membeli paling sedikit 1,5 m pita."
+    "Ada 4 motor yang keluar.",
+    "Tepat sebelum rombongan masuk ada 8 motor.",
+    "Setelah rombongan masuk ada 20 motor."
    ],
-   "k": "BSB",
-   "e": "Sisa 16 − 13 = 3 potong. Kekurangan 5 − 3 = 2 potong atau 2 × 75 cm = 1,5 m.",
+   "k": "BSS",
+   "e": "Kapasitas 36 ÷ 2 = 18. Terisi 17 setelah rombongan datang, sebelumnya 17 − 12 = 5. Jadi 9 − 5 = 4 motor keluar.",
    "subject": "Matematika",
-   "block": "m9",
+   "block": "m26",
    "t": 2
   },
   {
-   "p": "Paling lambat pukul berapa rombongan berangkat dari sekolah?",
+   "p": "Berapa persen tugas Caca yang telah selesai?",
    "o": [
-    "07.45",
-    "07.55",
-    "08.05",
-    "08.15"
+    "25%",
+    "50%",
+    "66%",
+    "75%"
    ],
-   "k": "B",
-   "e": "Harus di peron pukul 08.50. Kurangi waktu berjalan 10 menit dan perjalanan 45 menit sehingga diperoleh pukul 07.55.",
+   "k": "D",
+   "e": "Caca menyelesaikan 3 dari 4 bagian. Bagi banyak bagian selesai dengan seluruh bagian lalu kalikan 100%. Hasilnya 75%.",
    "subject": "Matematika",
-   "block": "m10",
+   "block": "m27",
    "t": 0
   },
   {
-   "p": "Pukul berapa kereta benar-benar tiba di tujuan?",
+   "p": "Periksa jumlah yang sudah diselesaikan.",
    "o": [
-    "10.33",
-    "10.45",
-    "10.57",
-    "11.07"
+    "Danu menyelesaikan 219 halaman.",
+    "Antok menyelesaikan 170 halaman.",
+    "Caca menyelesaikan 287 halaman."
    ],
-   "k": "C",
-   "e": "Pukul 09.10 ditambah 1 jam 35 menit menjadi 10.45. Setelah ditambah 12 menit, waktu tiba 10.57.",
+   "k": "BBS",
+   "e": "Danu menyelesaikan ½ × 438 = 219. Antok menyelesaikan 2/4 × 340 = 170. Caca menyelesaikan 75% × 384 = 288.",
    "subject": "Matematika",
-   "block": "m10",
-   "t": 0
+   "block": "m28",
+   "t": 2
+  },
+  {
+   "p": "Bahan mana saja yang masing-masing mengandung sedikitnya 55 gram protein dalam sampel 250 gram?",
+   "o": [
+    "Daging",
+    "Telur",
+    "Ikan"
+   ],
+   "k": "AC",
+   "e": "Berat 250 g sama dengan 2,5 kali 100 g. Hasilnya Daging 60 g, Telur 30 g, dan Ikan 55 g. Nilai yang sama dengan batas juga memenuhi syarat.",
+   "subject": "Matematika",
+   "block": "m29",
+   "t": 1
+  },
+  {
+   "p": "Nilai setiap usul secara terpisah.",
+   "o": [
+    "Ikan mencukupi tambahan protein.",
+    "Telur mencukupi tambahan lemak.",
+    "Daging mencukupi tambahan kedua komponen."
+   ],
+   "k": "SBB",
+   "e": "Sampel 50 gram memuat separuh angka di tabel. Ikan memberi 11 g protein, kurang 1 g. Telur memberi 7 g lemak. Daging memberi 12 g protein dan 5 g lemak, tepat memenuhi keduanya.",
+   "subject": "Matematika",
+   "block": "m30",
+   "t": 2
   }
  ],
  "images": {},
@@ -766,17 +899,38 @@ window.paket.push({
   "8": "<div class=\"reading\"><b>Di balik senyum kita</b><p>Di kelas, Dimas mengamati gambar potongan gigi. Lapisan keras di bagian terluar disebut email. Di bawahnya ada dentin. Ruang paling dalam disebut pulpa. Di sanalah terdapat saraf dan pembuluh darah.</p><svg class=\"figure\" viewBox=\"0 0 340 195\" role=\"img\" aria-label=\"Panah menunjuk email pada bagian luar, dentin di tengah dan pulpa di pusat gigi\"><defs><marker id=\"tip\" orient=\"auto\" markerWidth=\"5\" markerHeight=\"6\" refX=\"5\" refY=\"3\"><path d=\"M0 0L5 3 0 6Z\" fill=\"#245283\"/></marker></defs><path fill=\"#d7f3ff\" stroke=\"#437ca1\" stroke-width=\"2\" d=\"M92 18Q8 -8 34 75C47 109 42 174 65 180Q76 181 83 122Q92 83 101 122Q112 193 124 177C141 152 132 113 151 72Q174 -6 92 18\"/><path fill=\"#ffce74\" d=\"M92 34Q25 7 51 74L65 151Q78 38 120 151L135 73Q157 8 92 34\"/><path fill=\"#e5706b\" d=\"M62 60Q64 44 92 51Q126 38 123 71L115 104Q89 60 70 108Z\"/><g stroke=\"#245283\" stroke-width=\"2\" marker-end=\"url(#tip)\"><path d=\"M231 26H149\"/><path d=\"M231 73L129 56\"/><path d=\"M231 121L95 66\"/></g><text x=\"267\" y=\"31\">Email</text><text x=\"267\" y=\"78\">Dentin</text><text x=\"267\" y=\"126\">Pulpa</text></svg><p>Sisa makanan manis mudah tertinggal di sela gigi. Jika sisa itu dibiarkan, bakteri mendapat makanan dan berkembang biak. Saat mengolah gula, bakteri menghasilkan asam. Sedikit demi sedikit asam merusak lapisan pelindung. Lama-kelamaan dapat terbentuk lubang yang makin dalam.</p><p>Dimas kini mengerti mengapa gigi yang tampak bersih dari jauh tetap perlu disikat dengan teliti. Ia menempelkan gambar itu di dekat cermin agar ingat membersihkan bagian yang sulit dijangkau.</p></div>",
   "9": "<div class=\"reading\"><b>Di gerbang lama</b><p>Saat aku kembali ke sekolah lama<br>teringat senyummu di balik pagar<br>dan dua tangan terbuka menyambutku<br>sebelum sempat kupanggil namamu.</p><p>Pernah aku merobek layanganmu<br>kau memaafkanku sore itu<br>kita mencari kertas di dalam laci<br>lalu merangkainya kembali.</p><p>Kini giliranmu jauh dari rumah<br>kirimkan ceritamu saat sedih<br>akan kubagi kabar yang membuatmu tertawa<br>seperti dulu kau menghiburku.</p><p>Biar kalender berganti berkali-kali<br>semoga persahabatan kita tetap berakar<br>meski jalan pulang kita berbeda.</p></div>",
   "10": "<div class=\"reading\"><b>Kriuk dari berbagai daerah</b><p>Kelas enam menata stan makanan tradisional. Di sisi kiri ada tiga contoh bentuk kerupuk. Di sisi kanan terdapat dua catatan yang dikumpulkan tim peneliti kecil.</p><svg class=\"figure\" viewBox=\"0 0 340 120\" role=\"img\" aria-label=\"Rambak berbentuk potongan persegi, rengginang bulat berbutir, gendar lonjong\"><defs><pattern id=\"rice\" width=\"9\" height=\"9\" patternUnits=\"userSpaceOnUse\"><rect width=\"9\" height=\"9\" fill=\"#c38742\"/><ellipse cx=\"4\" cy=\"4\" rx=\"2.6\" ry=\"4\" fill=\"#fff1cb\" transform=\"rotate(35 4 4)\"/></pattern></defs><g stroke=\"#ac6c21\" stroke-width=\"2\"><path fill=\"#efb35d\" d=\"M17 33L67 13 93 56 42 78Z\"/><path fill=\"#ffd98f\" d=\"M17 33L22 50 44 86 94 63 93 56 42 78Z\"/><circle cx=\"170\" cy=\"48\" r=\"36\" fill=\"url(#rice)\"/><ellipse cx=\"283\" cy=\"47\" rx=\"44\" ry=\"25\" transform=\"rotate(-32 283 47)\" fill=\"#f7d398\"/></g><text x=\"54\" y=\"108\">Rambak</text><text x=\"170\" y=\"108\">Rengginang</text><text x=\"283\" y=\"108\">Gendar</text></svg><p><b>Jejak masa lalu</b><br>Nama rambak muncul dalam catatan tentang kerupuk yang telah dinikmati sejak dahulu. Di meja lain, pengunjung juga dapat mencicipi kerupuk melarat.</p><p><b>Perjalanan ke luar negeri</b><br>Dalam simulasi perdagangan kelas, sebuah koperasi mengirim 800 kg kerupuk ke pembeli di luar negeri. Nilai ekspornya mencapai Rp32 juta. Tim mencatat berat kiriman dan nilai penjualan dalam dua kolom terpisah agar mudah dibandingkan dengan pengiriman berikutnya.</p><p><small>Angka perdagangan merupakan data rekaan untuk latihan.</small></p></div>",
-  "m1": "<div class=\"reading\"><b>Kios roti kelas enam</b><p>Pagi hari, panitia bazar menerima 8 nampan roti. Setiap nampan berisi 24 roti. Sebelum kios dibuka, seperempat dari seluruh roti disisihkan untuk para relawan. Roti lainnya dimasukkan ke dalam kantong, masing-masing berisi 6 buah. Saat istirahat pertama, 17 kantong terjual. Panitia menjual tiap kantong seharga Rp12.000 dan tidak menjual roti satuan.</p></div>",
-  "m2": "<div class=\"reading\"><b>Pagar kebun baca</b><p>Di belakang perpustakaan ada kebun berbentuk persegi panjang dengan panjang 18 m dan lebar 12 m. Sekolah ingin memasang pagar di sekeliling kebun, kecuali pada dua pintu yang masing-masing selebar 1,5 m. Di dalam kebun, sebuah sudut berukuran 6 m × 4 m dipakai untuk tempat membaca. Sisa tanah akan ditanami rumput.</p></div>",
-  "m3": "<div class=\"reading\"><b>Dua mobil layanan</b><p>Di Desa Seruni, mobil perpustakaan datang setiap 6 hari, sedangkan mobil pemeriksaan mata datang setiap 8 hari. Pada tanggal 3 Juni, keduanya datang bersamaan. Jadwal tetap berjalan termasuk hari libur. Pustakawan ingin mengadakan kegiatan mendongeng pada kunjungan bersama berikutnya. Ia juga mencatat semua kunjungan mobil perpustakaan sepanjang Juni, termasuk tanggal 3.</p></div>",
-  "m4": "<div class=\"reading\"><b>Air untuk kemah</b><p>Sebelum berangkat, regu Merah mengisi penuh dua jeriken berkapasitas 12,5 liter per jeriken. Saat tiba di lokasi, mereka menggunakan 4 liter untuk memasak. Semua air yang tersisa dibagi rata ke dalam 28 botol yang sama besar. Pada sore hari, enam botol sudah diminum sampai habis dan botol lainnya masih penuh.</p></div>",
-  "m5": "<div class=\"reading\"><b>Latihan tari</b><p>Selama lima hari, Lala mencatat lamanya latihan tari tanpa menghitung waktu istirahat. Hari Senin ia berlatih 35 menit, Selasa 45 menit, Rabu 40 menit, dan Kamis 30 menit. Catatan hari Jumat terkena air. Lala masih ingat bahwa rata-rata waktu latihan selama lima hari tepat 40 menit. Pelatih meminta Lala menyusun kembali catatannya.</p></div>",
-  "m6": "<div class=\"reading\"><b>Belanja alat lukis</b><p>Dina mendapat uang Rp100.000 untuk membeli alat lukis kelompoknya. Ia memilih satu kotak cat seharga Rp60.000 dan tiga kuas yang masing-masing berharga Rp8.000. Toko memberikan potongan 15% khusus untuk kotak cat. Kuas tetap dibayar dengan harga biasa. Dina ingin memakai seluruh uang kembalian untuk membeli kertas seharga Rp2.500 per lembar.</p></div>",
-  "m7": "<div class=\"reading\"><b>Peta rute sepeda</b><p>Panitia membuat peta berskala 1 banding 25.000. Pada peta, jalan dari sekolah ke pos pertama sepanjang 8 cm dan dari pos pertama ke danau sepanjang 12 cm. Peserta bersepeda melalui kedua ruas itu, kemudian pulang lewat jalan yang sama. Mereka melaju rata-rata 10 km per jam selama bergerak dan beristirahat 15 menit di danau.</p></div>",
-  "m8": "<div class=\"reading\"><b>Kotak pajangan</b><p>Pak Danu membuat kotak pajangan berbentuk balok dengan ukuran bagian dalam 60 cm × 40 cm × 30 cm. Siswa akan mengisi kotak itu dengan kubus warna-warni yang panjang rusuknya 10 cm. Kubus disusun rapat sejajar sisi kotak, mulai dari dasar. Ketika bel berbunyi, baru dua lapisan penuh yang selesai disusun.</p></div>",
-  "m9": "<div class=\"reading\"><b>Pita medali</b><p>Panitia lomba memiliki dua gulung pita merah sepanjang 7,5 m dan 4,5 m. Setiap medali membutuhkan satu potong pita utuh sepanjang 75 cm. Sisa potongan tidak boleh disambung. Setelah semua pita dipotong, panitia memasang pita pada 13 medali. Menjelang penutupan, datang pesanan tambahan untuk lima medali dengan ukuran pita yang sama.</p></div>",
-  "m10": "<div class=\"reading\"><b>Kereta ke museum</b><p>Rombongan sekolah harus sudah berada di peron 20 menit sebelum kereta berangkat pukul 09.10. Perjalanan dari sekolah ke stasiun memakan waktu 45 menit, lalu rombongan perlu berjalan 10 menit dari gerbang ke peron. Kereta dijadwalkan menempuh perjalanan selama 1 jam 35 menit. Pada hari itu kereta berangkat tepat waktu tetapi tiba 12 menit lebih lambat dari jadwal.</p></div>"
+  "m1": "<div class=\"reading\"><b>Adonan kue</b><p>Lina menyiapkan susu untuk membuat kue kukus. Persediaan awalnya 3/4 liter. Ada tambahan setengah liter. Setelah bahan diaduk hingga merata, seluruhnya dibagi sama banyak ke dalam dua wadah kosong. Tidak ada bahan yang tumpah.</p></div>",
+  "m2": "<div class=\"reading\"><b>Potongan di toko buku</b><p>Harga sebuah komik adalah Rp24.000. Di toko yang sama, harga buku gambar setengah harga komik, sedangkan harga buku tulis sebesar 0,75 kali harga komik. Pada hari pembukaan, setiap barang mendapat potongan 10%. Fina hanya memilih satu buku gambar dan satu buku tulis.</p></div>",
+  "m3": "<div class=\"reading\"><b>Pengemasan susu kedelai</b><p>Pak Damar menyaring susu kedelai. Ada 5 wadah, masing-masing berisi 4,6 liter. Seluruh cairan digunakan untuk mengisi penuh 50 botol besar dan 15 botol kecil. Kapasitas setiap botol kecil separuh kapasitas satu botol besar.</p></div>",
+  "m4": "<div class=\"reading\"><b>Papan ular tangga</b><p>Mae mengocok dadu saat bermain ular tangga. Pada keenam sisinya terdapat bilangan 1 sampai 6, masing-masing muncul sekali. Ketiga pasangan sisi yang berhadapan memiliki jumlah titik yang sama. Gambar menunjukkan sisi yang menghadap ke atas.</p><svg class=\"figure\" role=\"img\" aria-label=\"Dadu dengan 4 titik di atas\" viewBox=\"0 0 320 154\"><rect x=\"104\" y=\"12\" width=\"112\" height=\"112\" rx=\"18\" fill=\"#e2edff\" stroke=\"#396cb1\"/><circle cx=\"130\" cy=\"38\" r=\"9\" fill=\"#1a427d\"/><circle cx=\"190\" cy=\"98\" r=\"9\" fill=\"#1a427d\"/><circle cx=\"190\" cy=\"38\" r=\"9\" fill=\"#1a427d\"/><circle cx=\"130\" cy=\"98\" r=\"9\" fill=\"#1a427d\"/><text x=\"160\" y=\"144\">Tampak atas</text></svg></div>",
+  "m5": "<div class=\"reading\"><b>Bingkisan berbagi</b><p>Panitia menyiapkan paket untuk dibawa pulang. Setiap paket memuat 3 kg beras, dua bungkus gula masing-masing 5 hg, serta lima bungkus mi masing-masing 85 gram. Sebelum memasukkan semuanya ke kardus, petugas perlu mencatat berat isi saja. Berat kardus diabaikan.</p></div>",
+  "m6": "<div class=\"reading\"><b>Lima hari di perpustakaan</b><p>Petugas perpustakaan sekolah membuka pintu untuk siswa dari Senin sampai Jumat. Setiap pengunjung hanya dihitung satu kali dalam sehari. Petugas membuat diagram batang yang menunjukkan banyak pengunjung per hari. Sebelum hasilnya diumumkan, ketua kelas diminta memeriksa tiga kesimpulan berdasarkan diagram tersebut.</p><svg class=\"figure\" role=\"img\" aria-label=\"[10, 15, 20, 25, 25]\" viewBox=\"0 0 320 154\"><rect x=\"18\" y=\"93\" width=\"35\" height=\"30\" rx=\"3\" fill=\"#2375ba\"/><text x=\"35\" y=\"87\">10</text><text x=\"35\" y=\"143\">Sen</text><rect x=\"81\" y=\"78\" width=\"35\" height=\"45\" rx=\"3\" fill=\"#2375ba\"/><text x=\"98\" y=\"72\">15</text><text x=\"98\" y=\"143\">Sel</text><rect x=\"144\" y=\"63\" width=\"35\" height=\"60\" rx=\"3\" fill=\"#2375ba\"/><text x=\"161\" y=\"57\">20</text><text x=\"161\" y=\"143\">Rab</text><rect x=\"207\" y=\"48\" width=\"35\" height=\"75\" rx=\"3\" fill=\"#2375ba\"/><text x=\"224\" y=\"42\">25</text><text x=\"224\" y=\"143\">Kam</text><rect x=\"270\" y=\"48\" width=\"35\" height=\"75\" rx=\"3\" fill=\"#2375ba\"/><text x=\"287\" y=\"42\">25</text><text x=\"287\" y=\"143\">Jum</text></svg></div>",
+  "m7": "<div class=\"reading\"><b>Piktogram kegiatan kelas</b><p>Tiga siswa membuat catatan tentang jumlah buku yang dibaca selama sepekan. Mereka mengganti angka dengan lambang bulat supaya hasil pekerjaan mudah dibandingkan di papan kelas. Semua lambang memiliki nilai yang sama. Perhatikan keterangan di kepala tabel sebelum membaca hasil setiap siswa.</p><div style=\"overflow:auto\"><table style=\"width:100%;font-size:14px;border-collapse:collapse\"><tr style=\"background:#dceaff\"><td style=\"padding:7px\">Nama</td><td style=\"padding:7px\">Setiap ● mewakili 2</td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Rina</td><td style=\"padding:7px\">● ● ● ● ● </td></tr><tr style=\"background:#eef5ff\"><td style=\"padding:7px\">Dika</td><td style=\"padding:7px\">● ● ● ● </td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Siti</td><td style=\"padding:7px\">● ● ● </td></tr></table></div></div>",
+  "m8": "<div class=\"reading\"><b>Pembagian lahan cabai</b><p>Kelompok tani mengelola lahan seluas 3,5 hektare. Seperlima dari luas keseluruhan ditanami cabai. Sebanyak dua perlima dari luas keseluruhan dipakai untuk tomat. Semua bagian yang belum terpakai ditanami daun bawang. Hanya lahan cabai yang sudah mendapat saluran air.</p></div>",
+  "m9": "<div class=\"reading\"><b>Bak baru</b><p>Pengelola kolam mengganti bak penampung. Bentuk semula kubus dengan volume 9 m³. Pada rancangan balok yang baru, panjang dibuat dua kali rusuk lama dan lebar menjadi setengah rusuk lama. Tingginya tetap sama seperti semula.</p></div>",
+  "m10": "<div class=\"reading\"><b>Menuju Semarang</b><p>Keluarga Bayu berangkat dari Yogyakarta ke Semarang. Mereka berangkat pukul 06.00 dan menempuh 140 km. Saat bergerak, kendaraan melaju rata-rata 80 km/jam. Mereka berhenti satu kali selama 15 menit untuk beristirahat.</p></div>",
+  "m11": "<div class=\"reading\"><b>Kalender kegiatan</b><p>Hari ini tanggal 30 April. Mira melingkari tanggal 14 Juni mendatang sebagai hari ulang tahun Lala. Ia ingin membuat kartu hitung mundur untuk dipasang di dinding kelas. Pada kartu itu, hari ini tidak ikut dihitung dan hari acara ikut dihitung. Bulan Mei memiliki 31 hari.</p></div>",
+  "m12": "<div class=\"reading\"><b>Timbangan penjual buah</b><p>Keranjang belanja berisi dua buah alpukat dan 7 buah mangga. Setelah berat keranjang dikurangi, timbangan menunjukkan 3 kg. Penjual menimbang kedua alpukat bersama-sama dan hasilnya 1,25 kg. Semua mangga dipilih dengan berat yang sama agar mudah dibagikan.</p></div>",
+  "m13": "<div class=\"reading\"><b>Menyiram cabai</b><p>Petani menyiapkan air untuk menyiram tanaman cabai. Tangki berisi 0,8 hektoliter air. Petugas memindahkannya dengan bak berkapasitas 20 liter. Bak selalu diisi penuh dan dikosongkan sebelum digunakan kembali. Tidak ada air yang tumpah.</p></div>",
+  "m14": "<div class=\"reading\"><b>Kotak kubus satuan</b><p>Doni mencari wadah alat peraga matematika. Ia memiliki 64 benda berbentuk kubus dengan rusuk 1 cm. Semua benda harus masuk ke satu kotak dan mengisi seluruh ruang tanpa celah. Ukuran yang tercantum adalah ukuran bagian dalam.</p></div>",
+  "m15": "<div class=\"reading\"><b>Kebun binatang</b><p>Seorang pengunjung berhenti di gerbang dan membaca papan petunjuk. Keempat tujuan berada di jalan lurus yang sama, semuanya di sebelah timur gerbang. Angka pada papan menyatakan jarak dari gerbang, bukan jarak antartujuan. Pengunjung berjalan langsung tanpa memutar.</p><div style=\"overflow:auto\"><table style=\"width:100%;font-size:14px;border-collapse:collapse\"><tr style=\"background:#dceaff\"><td style=\"padding:7px\">Tujuan</td><td style=\"padding:7px\">Jarak ke timur</td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Zebra</td><td style=\"padding:7px\">60 m</td></tr><tr style=\"background:#eef5ff\"><td style=\"padding:7px\">Kapibara</td><td style=\"padding:7px\">80 m</td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Kanguru</td><td style=\"padding:7px\">95 m</td></tr><tr style=\"background:#eef5ff\"><td style=\"padding:7px\">Jerapah</td><td style=\"padding:7px\">120 m</td></tr></table></div></div>",
+  "m16": "<div class=\"reading\"><b>Stik pewangi</b><p>Dio memotong rotan untuk membuat stik pewangi. Bahan yang tersedia berupa satu batang atau utas sepanjang 320 cm. Setiap potongan harus utuh sepanjang 15 cm. Abaikan bahan yang hilang akibat pemotongan. Ia membuat sebanyak mungkin potongan yang memenuhi ukuran.</p></div>",
+  "m17": "<div class=\"reading\"><b>Lapangan bersama</b><p>Tiga sekolah berbagi lapangan untuk olahraga. Hari ini ketiga kelompok berada di tempat yang sama. Kelompok pertama kembali setiap 2 minggu, kelompok kedua setiap 3 minggu dan kelompok ketiga setiap 4 minggu. Jadwal terus berulang tanpa ada libur.</p></div>",
+  "m18": "<div class=\"reading\"><b>Pita kado</b><p>Anisa menyiapkan pita untuk membungkus kado. Di meja ada dua gulungan. Gulungan P berisi 3/4 meter dan gulungan Q berisi ½ meter. Ia memakai seluruh gulungan P dan satu dari dua potongan sama panjang hasil membagi gulungan Q.</p></div>",
+  "m19": "<div class=\"reading\"><b>Kue ulang tahun</b><p>Desti membagi kue dua rasa untuk teman-temannya. Gambar menunjukkan hasil akhirnya jika dilihat dari atas. Seluruh petak memiliki ukuran yang sama. Untuk memesan bahan lagi, mereka ingin menuliskan luas bagian cokelat tua sebagai pecahan dari luas seluruh susunan.</p><svg class=\"figure\" role=\"img\" aria-label=\"5 petak cokelat dari 12 petak\" viewBox=\"0 0 320 154\"><rect x=\"25\" y=\"30\" width=\"43\" height=\"44\" rx=\"3\" fill=\"#854626\"/><rect x=\"70\" y=\"30\" width=\"43\" height=\"44\" rx=\"3\" fill=\"#854626\"/><rect x=\"115\" y=\"30\" width=\"43\" height=\"44\" rx=\"3\" fill=\"#854626\"/><rect x=\"160\" y=\"30\" width=\"43\" height=\"44\" rx=\"3\" fill=\"#854626\"/><rect x=\"205\" y=\"30\" width=\"43\" height=\"44\" rx=\"3\" fill=\"#854626\"/><rect x=\"250\" y=\"30\" width=\"43\" height=\"44\" rx=\"3\" fill=\"#ffe19c\"/><rect x=\"25\" y=\"76\" width=\"43\" height=\"44\" rx=\"3\" fill=\"#ffe19c\"/><rect x=\"70\" y=\"76\" width=\"43\" height=\"44\" rx=\"3\" fill=\"#ffe19c\"/><rect x=\"115\" y=\"76\" width=\"43\" height=\"44\" rx=\"3\" fill=\"#ffe19c\"/><rect x=\"160\" y=\"76\" width=\"43\" height=\"44\" rx=\"3\" fill=\"#ffe19c\"/><rect x=\"205\" y=\"76\" width=\"43\" height=\"44\" rx=\"3\" fill=\"#ffe19c\"/><rect x=\"250\" y=\"76\" width=\"43\" height=\"44\" rx=\"3\" fill=\"#ffe19c\"/></svg></div>",
+  "m20": "<div class=\"reading\"><b>Batas tanah</b><p>Pak Boni akan memagari tanahnya. Denah berbentuk huruf L dengan semua sudut pertemuan sisi membentuk siku-siku atau lekukan siku-siku. Seluruh tepi termasuk lekukan harus tertutup tepat satu kali. Gambar hanya menunjukkan bentuk dan ukuran yang diketahui.</p><svg class=\"figure\" role=\"img\" aria-label=\"Bentuk L dengan lebar 20 m dan tinggi 14 m\" viewBox=\"0 0 320 154\"><path d=\"M70 20H250V80H178V134H70Z\" fill=\"#c7eddb\" stroke=\"#17685b\" stroke-width=\"2\"/><text x=\"160\" y=\"15\">20 m</text><text x=\"42\" y=\"80\">14 m</text><text x=\"274\" y=\"55\">8 m</text><text x=\"214\" y=\"98\">8 m</text></svg></div>",
+  "m21": "<div class=\"reading\"><b>Gerakan membaca</b><p>Tiga kelas mengikuti kegiatan bersama. Kelas pertama mengirim 28 siswa, kelas kedua 36 siswa dan kelas ketiga 32 siswa. Panitia menjanjikan 3 buku bacaan untuk setiap peserta. Persediaan di sekolah sudah habis. Pemasok hanya menjual dalam dus berisi 24 buah dengan jenis yang sama.</p></div>",
+  "m22": "<div class=\"reading\"><b>Lari sehat</b><p>Empat siswa berlari di lintasan desa. Target masing-masing 10 km. Saat petugas meminta laporan, mereka menggunakan bentuk bilangan yang berbeda. Catatan berikut menunjukkan kemajuan pada saat yang sama. Petugas ingin menyamakan satuan sebelum memeriksa siapa yang sudah mencapai tanda tertentu.</p><div style=\"overflow:auto\"><table style=\"width:100%;font-size:14px;border-collapse:collapse\"><tr style=\"background:#dceaff\"><td style=\"padding:7px\">Peserta</td><td style=\"padding:7px\">Kemajuan</td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Andi</td><td style=\"padding:7px\">0,4 bagian</td></tr><tr style=\"background:#eef5ff\"><td style=\"padding:7px\">Beni</td><td style=\"padding:7px\">60%</td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Citra</td><td style=\"padding:7px\">½ bagian</td></tr><tr style=\"background:#eef5ff\"><td style=\"padding:7px\">Dika</td><td style=\"padding:7px\">5,5 km</td></tr></table></div></div>",
+  "m23": "<div class=\"reading\"><b>Logo kelas</b><p>Kelas enam memilih bentuk untuk logo baru. Keempat sisi pola sama panjang. Dua pasang sisi yang saling berhadapan sejajar. Kedua diagonal berpotongan tegak lurus. Saat diukur, salah satu sudut dalamnya 60 derajat. Panjang kedua diagonal ternyata berbeda.</p></div>",
+  "m24": "<div class=\"reading\"><b>Sanggar tari</b><p>Rani mengikuti kelas tari pada Minggu pagi. Ia berangkat pukul 07.25. Perjalanan memerlukan 45 menit. Setibanya di lokasi ia langsung berlatih selama 1 jam 35 menit. Sebelum meninggalkan lokasi, ia beristirahat 20 menit sambil menunggu jemputan.</p></div>",
+  "m25": "<div class=\"reading\"><b>Parkir taman kota</b><p>Warga mengunjungi taman kota pada akhir pekan. Petugas mencatat kondisi awal dua zona parkir. Mobil berjajar satu baris dengan jatah panjang 2 m per mobil. Setiap motor memerlukan 2 m². Ukuran zona sudah mengeluarkan jalur untuk berjalan kaki. Selanjutnya 1 mobil keluar dan belum ada mobil masuk.</p><div style=\"overflow:auto\"><table style=\"width:100%;font-size:14px;border-collapse:collapse\"><tr style=\"background:#dceaff\"><td style=\"padding:7px\">Zona</td><td style=\"padding:7px\">Ukuran</td><td style=\"padding:7px\">Kondisi awal</td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Mobil</td><td style=\"padding:7px\">Panjang 36 m</td><td style=\"padding:7px\">9 mobil</td></tr><tr style=\"background:#eef5ff\"><td style=\"padding:7px\">Motor</td><td style=\"padding:7px\">Luas 36 m²</td><td style=\"padding:7px\">9 motor</td></tr></table></div></div>",
+  "m26": "<div class=\"reading\"><b>Parkir taman kota</b><p>Warga mengunjungi taman kota pada akhir pekan. Petugas mencatat kondisi awal dua zona parkir. Mobil berjajar satu baris dengan jatah panjang 2 m per mobil. Setiap motor memerlukan 2 m². Ukuran zona sudah mengeluarkan jalur untuk berjalan kaki. Beberapa motor keluar. Sesudah itu 12 motor masuk sekaligus dan tinggal satu tempat kosong. Tidak ada perubahan lain.</p><div style=\"overflow:auto\"><table style=\"width:100%;font-size:14px;border-collapse:collapse\"><tr style=\"background:#dceaff\"><td style=\"padding:7px\">Zona</td><td style=\"padding:7px\">Ukuran</td><td style=\"padding:7px\">Kondisi awal</td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Mobil</td><td style=\"padding:7px\">Panjang 36 m</td><td style=\"padding:7px\">9 mobil</td></tr><tr style=\"background:#eef5ff\"><td style=\"padding:7px\">Motor</td><td style=\"padding:7px\">Luas 36 m²</td><td style=\"padding:7px\">9 motor</td></tr></table></div></div>",
+  "m27": "<div class=\"reading\"><b>Tantangan membaca</b><p>Tiga anak memilih buku dengan ketebalan berbeda. Pada Kamis sore mereka menunjukkan kemajuannya. Setiap batang dibagi menjadi beberapa bagian sama besar. Kotak penuh menunjukkan bagian tugas yang selesai, sedangkan kotak kosong menunjukkan sisanya. Jumlah tugas tiap peserta bisa berbeda.</p><div style=\"overflow:auto\"><table style=\"width:100%;font-size:14px;border-collapse:collapse\"><tr style=\"background:#dceaff\"><td style=\"padding:7px\">Nama</td><td style=\"padding:7px\">Total halaman</td><td style=\"padding:7px\">Kemajuan</td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Danu</td><td style=\"padding:7px\">438</td><td style=\"padding:7px\">■□</td></tr><tr style=\"background:#eef5ff\"><td style=\"padding:7px\">Antok</td><td style=\"padding:7px\">340</td><td style=\"padding:7px\">■■□□</td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Caca</td><td style=\"padding:7px\">384</td><td style=\"padding:7px\">■■■□</td></tr></table></div></div>",
+  "m28": "<div class=\"reading\"><b>Tantangan membaca</b><p>Tiga anak memilih buku dengan ketebalan berbeda. Pada Kamis sore mereka menunjukkan kemajuannya. Setiap batang dibagi menjadi beberapa bagian sama besar. Kotak penuh menunjukkan bagian tugas yang selesai, sedangkan kotak kosong menunjukkan sisanya. Jumlah tugas tiap peserta bisa berbeda.</p><div style=\"overflow:auto\"><table style=\"width:100%;font-size:14px;border-collapse:collapse\"><tr style=\"background:#dceaff\"><td style=\"padding:7px\">Nama</td><td style=\"padding:7px\">Total halaman</td><td style=\"padding:7px\">Kemajuan</td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Danu</td><td style=\"padding:7px\">438</td><td style=\"padding:7px\">■□</td></tr><tr style=\"background:#eef5ff\"><td style=\"padding:7px\">Antok</td><td style=\"padding:7px\">340</td><td style=\"padding:7px\">■■□□</td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Caca</td><td style=\"padding:7px\">384</td><td style=\"padding:7px\">■■■□</td></tr></table></div></div>",
+  "m29": "<div class=\"reading\"><b>Membaca tabel makanan</b><p>Dalam permainan membaca label pangan, siswa membandingkan tiga bahan makanan. Tabel simulasi menunjukkan massa dua komponen dalam setiap 100 gram bahan. Kandungan tiap komponen berubah sebanding dengan berat sampel. Gunakan hanya data rekaan dalam tabel untuk latihan berhitung.</p><div style=\"overflow:auto\"><table style=\"width:100%;font-size:14px;border-collapse:collapse\"><tr style=\"background:#dceaff\"><td style=\"padding:7px\">Bahan</td><td style=\"padding:7px\">Protein</td><td style=\"padding:7px\">Lemak</td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Daging</td><td style=\"padding:7px\">24 g</td><td style=\"padding:7px\">10 g</td></tr><tr style=\"background:#eef5ff\"><td style=\"padding:7px\">Telur</td><td style=\"padding:7px\">12 g</td><td style=\"padding:7px\">14 g</td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Ikan</td><td style=\"padding:7px\">22 g</td><td style=\"padding:7px\">6 g</td></tr></table></div></div>",
+  "m30": "<div class=\"reading\"><b>Membaca tabel makanan</b><p>Dalam permainan membaca label pangan, siswa membandingkan tiga bahan makanan. Tabel simulasi menunjukkan massa dua komponen dalam setiap 100 gram bahan. Kandungan tiap komponen berubah sebanding dengan berat sampel. Gunakan hanya data rekaan dalam tabel untuk latihan berhitung. Tim perlu menambah setidaknya 12 gram protein dan 5 gram lemak. Mereka hanya boleh memilih satu sampel seberat 50 gram.</p><div style=\"overflow:auto\"><table style=\"width:100%;font-size:14px;border-collapse:collapse\"><tr style=\"background:#dceaff\"><td style=\"padding:7px\">Bahan</td><td style=\"padding:7px\">Protein</td><td style=\"padding:7px\">Lemak</td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Daging</td><td style=\"padding:7px\">24 g</td><td style=\"padding:7px\">10 g</td></tr><tr style=\"background:#eef5ff\"><td style=\"padding:7px\">Telur</td><td style=\"padding:7px\">12 g</td><td style=\"padding:7px\">14 g</td></tr><tr style=\"background:#ffffff\"><td style=\"padding:7px\">Ikan</td><td style=\"padding:7px\">22 g</td><td style=\"padding:7px\">6 g</td></tr></table></div></div>"
  },
  "ref": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/?jenis=mata-pelajaran-wajib&mapel=bahasa-indonesia",
- "source": "Bahasa Indonesia • Bacaan, gambar, dan soal adaptasi RuangTKA berdasarkan contoh Pusmendik. Matematika • Latihan mandiri."
+ "source": "RuangTKA • Adaptasi contoh Pusmendik dengan narasi, data dan gambar yang disusun ulang.",
+ "mathRef": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/?jenis=mata-pelajaran-wajib&mapel=matematika"
 });
